@@ -56,16 +56,22 @@ URL). The URL field in `Plugins → Load from URL` is the *local-mode* loader (`
 | qlmanage | present | SVG → PNG rasterisation for visual review (used for the glyph contact sheet) |
 | rsvg/imagemagick | absent | not needed |
 
-## Reversible smoke test (pending)
+## Reversible smoke test — EXECUTED 2026-11-29
 
-Planned on a dedicated `99 Smoke Test` page, in order, each step a separate `execute_code` with a
-screenshot check:
+On a dedicated `99 Smoke Test` page, one `execute_code` per step, export reviewed visually:
 
-1. `penpot.createBoard()` 1080×1080 named `smoke-board`.
-2. `createShapeFromSvg` with one generated glyph; assert child count and type.
-3. `createText` with a proposed family; assert `characters` and font application.
-4. Create one color token; `applyToken` to the board; read back `board.tokens`.
-5. `export_shape` the board; visual check.
-6. Remove the page (`page.remove()`); re-read structure to confirm restoration.
+1. `createPage` + `openPage` — ✅ (gotcha found: `createPage()` leaves default name `Page N`;
+   must rename, and a failed call can still have created the page — clean up debris)
+2. `createBoard` 1080×1080 cream — ✅
+3. `createShapeFromSvg(infinity-loop-01.svg)` — ✅ group with 3 children, 512×512,
+   **gradient survived the import**; renamed `glyph/infinity-loop-01`
+4. `createText("Bancakan 2026")` + fill — ✅, editable, default family (no brand font yet)
+5. tokens: created set `bancakan.primitive`, 9 color tokens from the sampled palette — ✅
+6. `applyToken(color.cream, ['fill'])` — fill resolved to `#fdf5eb` ✅, but `shape.tokens`
+   read back `{}` — token **binding** did not persist on the board; treat token application
+   read-back as unreliable until re-probed on a component.
+7. `export_shape` PNG — ✅ reviewed: cream field, gradient ∞, live text.
+8. Teardown: `page.remove()` — ✅; `Page 1` (user moodboard board) verified intact.
 
-The canvas is left untouched until that page exists; nothing outside `99 Smoke Test` may be written.
+**Verdict: full write path works in remote mode.** Canvas restored to the user's state
+(1 page: `Page 1`, moodboard board intact).
