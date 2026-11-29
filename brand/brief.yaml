@@ -1,0 +1,94 @@
+# Bancakan 2026 — brand brief (machine-readable)
+# Every field carries a source tag:
+#   moodboard  = observed in references/living-circuits.png
+#   supplied   = given by the client (JogjaDevs)
+#   proposal   = agent proposal, needs approval
+#   dummy      = placeholder, must be replaced
+
+meta:
+  schema: bancakan-brief/1
+  updated: 2026-11-29
+  kit: penpot-ai-kit@0.6.0
+
+event:
+  name: "Bancakan 2026"
+  title: "Bancakan 2026: Software is now everyone business"
+  theme: "Software is now everyone business"
+  concept: "Technology, people and ideas flow together like a living network."
+  direction: "Living Circuits"
+  organiser: "JogjaDevs"
+  date: "2026-12-19"
+  venue: "Universitas Teknologi Yogyakarta"
+  source: supplied
+
+narrative:
+  one_liner:
+    value: "An identity that draws software as light moving through people, not as machines."
+    source: proposal
+  principles:
+    - { value: "Digital logic, organic expression.", source: supplied }
+    - { value: "Photonic geometry, not generic AI imagery.", source: supplied }
+    - { value: "Human-centered, inclusive and festive.", source: supplied }
+    - { value: "Bold typography with editorial hierarchy.", source: supplied }
+    - { value: "Colorful, but with controlled visual density.", source: supplied }
+    - { value: "Real people interacting with abstract graphics.", source: supplied }
+  moodboard_reading:
+    - { value: "Glossy 3D ribbons loop behind and in front of laughing portraits; the ribbon behaves as a physical object catching light.", source: moodboard }
+    - { value: "The headline is a heavy grotesque in near-black on cream, with lime highlight blocks behind selected words.", source: moodboard }
+    - { value: "The wordmark exploration sets BANCAKAN in heavy caps with green/lime organic shapes intruding into the letterforms.", source: moodboard }
+    - { value: "Poster examples are cream, text-led, with one saturated accent per variant and a small photographic cut-out.", source: moodboard }
+    - { value: "Wayfinding uses pastel chips (coral, mint, sky) with simple icons and arrow affordances.", source: moodboard }
+    - { value: "The stage backdrop inverts to a deep purple-navy with glowing ribbons.", source: moodboard }
+
+graphic_language:
+  families:
+    - { id: infinity-loop, value: "Two crossing lobes with continuous stroke; reads as a ribbon in 3D.", source: moodboard }
+    - { id: ring-resonator, value: "Concentric or tangent rings, one broken by a gap.", source: moodboard }
+    - { id: waveguide, value: "Parallel channels turning through a 90-degree bend.", source: moodboard }
+    - { id: optical-splitter, value: "One path dividing into two or four with even taper.", source: moodboard }
+    - { id: radial-flower, value: "Petal ring around a hollow centre, petal count 5-8.", source: moodboard }
+    - { id: connected-nodes, value: "Rounded nodes joined by curved edges.", source: moodboard }
+    - { id: branching-path, value: "Y-shaped splits and re-joins.", source: moodboard }
+    - { id: wafer-pattern, value: "Orthogonal die grid with rounded reticle marks.", source: proposal }
+  materials:
+    - { id: iridescent-gloss, value: "Full-spectrum gradient along the tube, high specular, slight subsurface.", source: moodboard }
+    - { id: translucent-gel, value: "Milky transmission, colour bleeding at overlaps.", source: moodboard }
+    - { id: matte-clay, value: "Flat pastel, no highlight; used for chips and shapes.", source: proposal }
+
+composition:
+  grid:
+    value: "12-column modular grid, hero graphic may break it, type may not."
+    source: supplied
+  protected_zones:
+    value: "Event information occupies a graphic-free band."
+    source: supplied
+  layering:
+    value: "Ribbons pass behind and in front of portraits."
+    source: supplied
+  density_budget:
+    value: "One accent family per surface; maximum three type sizes per poster; one hero graphic."
+    source: proposal
+
+prohibitions:
+  - { value: "Generic robot-head illustrations", source: supplied }
+  - { value: "Arbitrary gradients without brand purpose", source: supplied }
+  - { value: "Conventional circuit-board wallpaper", source: supplied }
+  - { value: "Unrelated decorative icons", source: supplied }
+  - { value: "Flattened posters with uneditable text", source: supplied }
+  - { value: "Invented event dates or sponsor logos", source: supplied }
+
+deliverable_formats:
+  - { id: square, w: 1080, h: 1080, source: proposal }
+  - { id: portrait, w: 1080, h: 1350, source: proposal }
+  - { id: story, w: 1080, h: 1920, source: proposal }
+  - { id: landscape, w: 1920, h: 1080, source: proposal }
+  - { id: stage, w: 1920, h: 1080, source: proposal }
+  - { id: badge, w: 600, h: 900, source: proposal }
+
+content:
+  speakers:
+    file: data/speakers.json
+    count: 20
+    status: dummy
+  schedule: { status: missing, note: "no session times supplied" }
+  sponsors: { status: missing, note: "none supplied; never invent" }

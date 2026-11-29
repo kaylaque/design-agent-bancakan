@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+<title>wafer-pattern-02</title>
+<defs><linearGradient id="g0" x1="0.36" y1="0.02" x2="0.64" y2="0.98"><stop offset="0" stop-color="#7443FA"/><stop offset="0.5" stop-color="#0368FB"/></linearGradient></defs>
+  <rect x="74.47" y="74.47" width="52.75" height="52.75" rx="7.45" stroke="url(#g0)" stroke-width="6" opacity="0.66"/>
+  <rect x="152.05" y="74.47" width="52.75" height="52.75" rx="7.45" stroke="url(#g0)" stroke-width="8" opacity="0.86"/>
+  <rect x="229.62" y="74.47" width="52.75" height="52.75" rx="7.45" stroke="url(#g0)" stroke-width="8" opacity="0.68"/>
+  <rect x="307.2" y="74.47" width="52.75" height="52.75" rx="7.45" stroke="url(#g0)" stroke-width="8" opacity="0.78"/>
+  <rect x="384.78" y="74.47" width="52.75" height="52.75" rx="7.45" stroke="url(#g0)" stroke-width="8" opacity="0.92"/>
+  <rect x="152.05" y="152.05" width="52.75" height="52.75" rx="7.45" stroke="url(#g0)" stroke-width="6" opacity="0.77"/>
+  <rect x="307.2" y="152.05" width="52.75" height="52.75" rx="7.45" stroke="url(#g0)" stroke-width="6" opacity="0.93"/>
+  <rect x="384.78" y="152.05" width="52.75" height="52.75" rx="7.45" stroke="url(#g0)" stroke-width="6" opacity="0.59"/>
+  <rect x="74.47" y="229.62" width="52.75" height="52.75" rx="7.45" stroke="url(#g0)" stroke-width="8" opacity="0.57"/>
+  <rect x="152.05" y="229.62" width="52.75" height="52.75" rx="7.45" stroke="url(#g0)" stroke-width="6" opacity="0.83"/>
+  <rect x="229.62" y="229.62" width="52.75" height="52.75" rx="7.45" stroke="url(#g0)" stroke-width="6" opacity="0.71"/>
+  <rect x="307.2" y="229.62" width="52.75" height="52.75" rx="7.45" stroke="url(#g0)" stroke-width="8" opacity="0.69"/>
+  <rect x="384.78" y="229.62" width="52.75" height="52.75" rx="7.45" stroke="url(#g0)" stroke-width="6" opacity="0.73"/>
+  <rect x="74.47" y="307.2" width="52.75" height="52.75" rx="7.45" stroke="url(#g0)" stroke-width="8" opacity="0.82"/>
+  <rect x="152.05" y="307.2" width="52.75" height="52.75" rx="7.45" stroke="url(#g0)" stroke-width="6" opacity="0.55"/>
+  <rect x="229.62" y="307.2" width="52.75" height="52.75" rx="7.45" stroke="url(#g0)" stroke-width="6" opacity="0.79"/>
+  <rect x="307.2" y="307.2" width="52.75" height="52.75" rx="7.45" stroke="url(#g0)" stroke-width="8" opacity="0.74"/>
+  <rect x="74.47" y="384.78" width="52.75" height="52.75" rx="7.45" stroke="url(#g0)" stroke-width="8" opacity="0.97"/>
+  <rect x="152.05" y="384.78" width="52.75" height="52.75" rx="7.45" stroke="url(#g0)" stroke-width="6" opacity="0.71"/>
+  <rect x="307.2" y="384.78" width="52.75" height="52.75" rx="7.45" stroke="url(#g0)" stroke-width="6" opacity="0.68"/>
+  <rect x="384.78" y="384.78" width="52.75" height="52.75" rx="7.45" stroke="url(#g0)" stroke-width="8" opacity="0.75"/>
+  <circle cx="256" cy="256" r="17.07" fill="#000000"/>
+</svg>

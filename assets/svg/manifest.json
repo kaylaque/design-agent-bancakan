@@ -1,0 +1,407 @@
+{
+  "schema": "bancakan-glyphs/1",
+  "size": 512,
+  "baseSeed": 2026,
+  "palette": {
+    "green": "#009D67",
+    "coral": "#F36B55",
+    "purple": "#7443FA",
+    "blue": "#0368FB",
+    "lime": "#CBF94E",
+    "peach": "#FCCCAE",
+    "cream": "#FDF5EB",
+    "ink": "#000000",
+    "stage-navy": "#221259"
+  },
+  "glyphs": [
+    {
+      "id": "infinity-loop-01",
+      "family": "infinity-loop",
+      "seed": 2127,
+      "file": "assets/svg/infinity-loop-01.svg",
+      "sha256_16": "2ce3c4e097222459",
+      "colors": [
+        "coral",
+        "lime",
+        "purple"
+      ],
+      "params": {
+        "index": 0,
+        "strokeWidth": "26"
+      },
+      "penpotComponent": null
+    },
+    {
+      "id": "infinity-loop-02",
+      "family": "infinity-loop",
+      "seed": 2228,
+      "file": "assets/svg/infinity-loop-02.svg",
+      "sha256_16": "55eb9f09f0c4714b",
+      "colors": [
+        "blue",
+        "green",
+        "lime"
+      ],
+      "params": {
+        "index": 1,
+        "strokeWidth": "30"
+      },
+      "penpotComponent": null
+    },
+    {
+      "id": "infinity-loop-03",
+      "family": "infinity-loop",
+      "seed": 2329,
+      "file": "assets/svg/infinity-loop-03.svg",
+      "sha256_16": "9f0244374c4a36a7",
+      "colors": [
+        "coral",
+        "green",
+        "lime"
+      ],
+      "params": {
+        "index": 2,
+        "strokeWidth": "34"
+      },
+      "penpotComponent": null
+    },
+    {
+      "id": "ring-resonator-01",
+      "family": "ring-resonator",
+      "seed": 2430,
+      "file": "assets/svg/ring-resonator-01.svg",
+      "sha256_16": "52b3c769c3e1541e",
+      "colors": [
+        "coral",
+        "lime"
+      ],
+      "params": {
+        "index": 0,
+        "strokeWidth": "24"
+      },
+      "penpotComponent": null
+    },
+    {
+      "id": "ring-resonator-02",
+      "family": "ring-resonator",
+      "seed": 2531,
+      "file": "assets/svg/ring-resonator-02.svg",
+      "sha256_16": "ae234fefc2e5b630",
+      "colors": [
+        "blue",
+        "green"
+      ],
+      "params": {
+        "index": 1,
+        "strokeWidth": "16"
+      },
+      "penpotComponent": null
+    },
+    {
+      "id": "ring-resonator-03",
+      "family": "ring-resonator",
+      "seed": 2632,
+      "file": "assets/svg/ring-resonator-03.svg",
+      "sha256_16": "2e611573b34084b4",
+      "colors": [
+        "blue",
+        "green"
+      ],
+      "params": {
+        "index": 2,
+        "strokeWidth": "20"
+      },
+      "penpotComponent": null
+    },
+    {
+      "id": "waveguide-01",
+      "family": "waveguide",
+      "seed": 2733,
+      "file": "assets/svg/waveguide-01.svg",
+      "sha256_16": "773cd23828068ee9",
+      "colors": [
+        "green",
+        "purple"
+      ],
+      "params": {
+        "index": 0,
+        "strokeWidth": "20"
+      },
+      "penpotComponent": null
+    },
+    {
+      "id": "waveguide-02",
+      "family": "waveguide",
+      "seed": 2834,
+      "file": "assets/svg/waveguide-02.svg",
+      "sha256_16": "39cf3565f19d567a",
+      "colors": [
+        "green",
+        "purple"
+      ],
+      "params": {
+        "index": 1,
+        "strokeWidth": "12"
+      },
+      "penpotComponent": null
+    },
+    {
+      "id": "waveguide-03",
+      "family": "waveguide",
+      "seed": 2935,
+      "file": "assets/svg/waveguide-03.svg",
+      "sha256_16": "6d15b49e2d51969f",
+      "colors": [
+        "blue",
+        "lime"
+      ],
+      "params": {
+        "index": 2,
+        "strokeWidth": "12"
+      },
+      "penpotComponent": null
+    },
+    {
+      "id": "optical-splitter-01",
+      "family": "optical-splitter",
+      "seed": 3036,
+      "file": "assets/svg/optical-splitter-01.svg",
+      "sha256_16": "9da232e286c8ec3d",
+      "colors": [
+        "green",
+        "purple"
+      ],
+      "params": {
+        "index": 0,
+        "strokeWidth": "25.2"
+      },
+      "penpotComponent": null
+    },
+    {
+      "id": "optical-splitter-02",
+      "family": "optical-splitter",
+      "seed": 3137,
+      "file": "assets/svg/optical-splitter-02.svg",
+      "sha256_16": "2b58f4570ca0339b",
+      "colors": [
+        "coral",
+        "lime"
+      ],
+      "params": {
+        "index": 1,
+        "strokeWidth": "39.6"
+      },
+      "penpotComponent": null
+    },
+    {
+      "id": "optical-splitter-03",
+      "family": "optical-splitter",
+      "seed": 3238,
+      "file": "assets/svg/optical-splitter-03.svg",
+      "sha256_16": "97edefab2129d01b",
+      "colors": [
+        "blue",
+        "coral"
+      ],
+      "params": {
+        "index": 2,
+        "strokeWidth": "32.4"
+      },
+      "penpotComponent": null
+    },
+    {
+      "id": "radial-flower-01",
+      "family": "radial-flower",
+      "seed": 3339,
+      "file": "assets/svg/radial-flower-01.svg",
+      "sha256_16": "af47b34590ab1c79",
+      "colors": [
+        "coral",
+        "purple"
+      ],
+      "params": {
+        "index": 0,
+        "strokeWidth": null
+      },
+      "penpotComponent": null
+    },
+    {
+      "id": "radial-flower-02",
+      "family": "radial-flower",
+      "seed": 3440,
+      "file": "assets/svg/radial-flower-02.svg",
+      "sha256_16": "68546f053a4f5cd2",
+      "colors": [
+        "coral",
+        "lime"
+      ],
+      "params": {
+        "index": 1,
+        "strokeWidth": null
+      },
+      "penpotComponent": null
+    },
+    {
+      "id": "radial-flower-03",
+      "family": "radial-flower",
+      "seed": 3541,
+      "file": "assets/svg/radial-flower-03.svg",
+      "sha256_16": "7bff30ff627f5d89",
+      "colors": [
+        "coral",
+        "green"
+      ],
+      "params": {
+        "index": 2,
+        "strokeWidth": null
+      },
+      "penpotComponent": null
+    },
+    {
+      "id": "connected-nodes-01",
+      "family": "connected-nodes",
+      "seed": 3642,
+      "file": "assets/svg/connected-nodes-01.svg",
+      "sha256_16": "a0d82b8ce9f71e04",
+      "colors": [
+        "lime",
+        "purple"
+      ],
+      "params": {
+        "index": 0,
+        "strokeWidth": "10"
+      },
+      "penpotComponent": null
+    },
+    {
+      "id": "connected-nodes-02",
+      "family": "connected-nodes",
+      "seed": 3743,
+      "file": "assets/svg/connected-nodes-02.svg",
+      "sha256_16": "08529caa7df4aed6",
+      "colors": [
+        "blue",
+        "purple"
+      ],
+      "params": {
+        "index": 1,
+        "strokeWidth": "14"
+      },
+      "penpotComponent": null
+    },
+    {
+      "id": "connected-nodes-03",
+      "family": "connected-nodes",
+      "seed": 3844,
+      "file": "assets/svg/connected-nodes-03.svg",
+      "sha256_16": "69d3b207fb64b41c",
+      "colors": [
+        "blue",
+        "coral"
+      ],
+      "params": {
+        "index": 2,
+        "strokeWidth": "14"
+      },
+      "penpotComponent": null
+    },
+    {
+      "id": "branching-path-01",
+      "family": "branching-path",
+      "seed": 3945,
+      "file": "assets/svg/branching-path-01.svg",
+      "sha256_16": "532d38bf097eaec5",
+      "colors": [
+        "blue",
+        "green"
+      ],
+      "params": {
+        "index": 0,
+        "strokeWidth": "40.8"
+      },
+      "penpotComponent": null
+    },
+    {
+      "id": "branching-path-02",
+      "family": "branching-path",
+      "seed": 4046,
+      "file": "assets/svg/branching-path-02.svg",
+      "sha256_16": "3d291b6173c10f08",
+      "colors": [
+        "coral",
+        "lime"
+      ],
+      "params": {
+        "index": 1,
+        "strokeWidth": "34"
+      },
+      "penpotComponent": null
+    },
+    {
+      "id": "wafer-pattern-01",
+      "family": "wafer-pattern",
+      "seed": 4147,
+      "file": "assets/svg/wafer-pattern-01.svg",
+      "sha256_16": "e416ed5e1b862677",
+      "colors": [
+        "green",
+        "lime"
+      ],
+      "params": {
+        "index": 0,
+        "strokeWidth": "8"
+      },
+      "penpotComponent": null
+    },
+    {
+      "id": "wafer-pattern-02",
+      "family": "wafer-pattern",
+      "seed": 4248,
+      "file": "assets/svg/wafer-pattern-02.svg",
+      "sha256_16": "aeaa89110ec0fdd1",
+      "colors": [
+        "blue",
+        "purple"
+      ],
+      "params": {
+        "index": 1,
+        "strokeWidth": "6"
+      },
+      "penpotComponent": null
+    },
+    {
+      "id": "ribbon-01",
+      "family": "ribbon",
+      "seed": 4349,
+      "file": "assets/svg/ribbon-01.svg",
+      "sha256_16": "de57af3b716a55a1",
+      "colors": [
+        "coral",
+        "lime",
+        "purple"
+      ],
+      "params": {
+        "index": 0,
+        "strokeWidth": null
+      },
+      "penpotComponent": null
+    },
+    {
+      "id": "ribbon-02",
+      "family": "ribbon",
+      "seed": 4450,
+      "file": "assets/svg/ribbon-02.svg",
+      "sha256_16": "d7094134911c0c4d",
+      "colors": [
+        "blue",
+        "lime",
+        "purple"
+      ],
+      "params": {
+        "index": 1,
+        "strokeWidth": null
+      },
+      "penpotComponent": null
+    }
+  ]
+}

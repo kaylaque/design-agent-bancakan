@@ -1,0 +1,42 @@
+{
+  "$schema": "bancakan-layout/1",
+  "meta": {
+    "updated": "2026-11-29",
+    "grid_unit": 4,
+    "status": "proposal; the brief fixes only 'underlying modular grid', 'hero may break it', 'protected zones for event information', and ribbon/portrait layering"
+  },
+  "formats": {
+    "square": { "w": 1080, "h": 1080, "columns": 12, "margin": 72, "gutter": 24, "baseline": 8 },
+    "portrait": { "w": 1080, "h": 1350, "columns": 12, "margin": 72, "gutter": 24, "baseline": 8 },
+    "story": { "w": 1080, "h": 1920, "columns": 12, "margin": 88, "gutter": 24, "baseline": 8 },
+    "landscape": { "w": 1920, "h": 1080, "columns": 16, "margin": 96, "gutter": 32, "baseline": 8 },
+    "stage": { "w": 1920, "h": 1080, "columns": 16, "margin": 0, "gutter": 32, "baseline": 8 },
+    "badge": { "w": 600, "h": 900, "columns": 6, "margin": 40, "gutter": 16, "baseline": 4 }
+  },
+  "zones": {
+    "description": "Every campaign surface reserves these zones before graphics are placed.",
+    "ordered": ["organiser-mark", "event-label", "hero-graphic", "title", "speaker-block", "event-info", "credits"],
+    "protected": ["event-info", "credits"],
+    "rule": "Graphics may overlap hero-graphic, title backdrop and speaker-block. Never event-info or credits."
+  },
+  "composition_rules": [
+    { "id": "grid-holds-type", "value": "Type and event information snap to the column grid; only the hero graphic may break it.", "source": "supplied" },
+    { "id": "info-clear", "value": "Event information sits in a graphic-free band with at least 32px of clear space on all sides.", "source": "proposal" },
+    { "id": "ribbon-sandwich", "value": "At least one ribbon passes in front of the portrait and at least one behind, or the layer stack violates the brief.", "source": "supplied" },
+    { "id": "face-clear", "value": "No graphic, ribbon or text may intersect the eye line or mouth region of a portrait.", "source": "supplied" },
+    { "id": "density-cap", "value": "At most one hero graphic, three type sizes, one saturated accent family and two secondary accents per surface.", "source": "proposal" },
+    { "id": "hero-bleed", "value": "The hero graphic bleeds off at least one edge; a fully contained hero reads as an illustration, not a living circuit.", "source": "proposal" },
+    { "id": "accent-scarcity", "value": "The saturated accent occupies no more than 15 percent of the surface area.", "source": "proposal" },
+    { "id": "text-live", "value": "All copy remains native Penpot text; never flattened or outlined.", "source": "supplied" }
+  ],
+  "safe_area": {
+    "print_bleed_mm": 3,
+    "note": "print specs are proposals; no print format was supplied"
+  },
+  "overlap_tolerances": {
+    "text_vs_text_min_px": 8,
+    "text_vs_edge_min_px": 24,
+    "text_vs_graphic_clear_px": 16,
+    "logo_clear_space": "0.5x the mark height"
+  }
+}

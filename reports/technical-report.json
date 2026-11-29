@@ -1,0 +1,35 @@
+{
+  "ok": true,
+  "checks": [
+    {
+      "check": "unique-ids",
+      "ok": true,
+      "detail": "24 glyphs"
+    },
+    {
+      "check": "glyph-count",
+      "ok": true,
+      "detail": "24 glyphs"
+    },
+    {
+      "check": "glyph-integrity",
+      "ok": true,
+      "detail": "parse + hash + palette + no raster"
+    },
+    {
+      "check": "determinism",
+      "ok": true,
+      "detail": "seed reproduces all glyphs byte-identically"
+    },
+    {
+      "check": "token-refs",
+      "ok": true,
+      "detail": "12 primitives resolve"
+    },
+    {
+      "check": "event-facts",
+      "ok": true,
+      "detail": "only supplied facts present"
+    }
+  ]
+}

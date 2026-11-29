@@ -1,0 +1,30 @@
+{
+  "event": "Bancakan 2026: Software is now everyone business",
+  "date": "2026-12-19",
+  "venue": "Universitas Teknologi Yogyakarta",
+  "organiser": "JogjaDevs",
+  "note": "All 20 profiles are DUMMY placeholders: invented names and roles, avatars from the free-user-avatars set. Replace before any public export.",
+  "avatarSource": "https://github.com/BaseMax/free-user-avatars/tree/main/png-transparent",
+  "speakers": [
+    { "id": "speaker-01", "name": "Adi Nugroho", "role": "Backend Engineer", "dummy": true, "avatar": "https://raw.githubusercontent.com/BaseMax/free-user-avatars/main/png-transparent/0450249b131eec36dc8333b7cf847bc4.png" },
+    { "id": "speaker-02", "name": "Sari Wulandari", "role": "Product Designer", "dummy": true, "avatar": "https://raw.githubusercontent.com/BaseMax/free-user-avatars/main/png-transparent/1a270860bac2c66b434968a3047822e3.png" },
+    { "id": "speaker-03", "name": "Bagus Pratama", "role": "Platform Engineer", "dummy": true, "avatar": "https://raw.githubusercontent.com/BaseMax/free-user-avatars/main/png-transparent/2244af71ad0c25f2cb0a8efa167491fb.png" },
+    { "id": "speaker-04", "name": "Nia Kusuma", "role": "Design Systems Lead", "dummy": true, "avatar": "https://raw.githubusercontent.com/BaseMax/free-user-avatars/main/png-transparent/2b04cc0b930f82afe6c38d3209dcbdfd.png" },
+    { "id": "speaker-05", "name": "Rizky Hidayat", "role": "ML Engineer", "dummy": true, "avatar": "https://raw.githubusercontent.com/BaseMax/free-user-avatars/main/png-transparent/33642b1fa839338a7d53d78336a45ff0.png" },
+    { "id": "speaker-06", "name": "Dewi Anggraini", "role": "Frontend Engineer", "dummy": true, "avatar": "https://raw.githubusercontent.com/BaseMax/free-user-avatars/main/png-transparent/44198079c5211172a61405b5049f3bfb.png" },
+    { "id": "speaker-07", "name": "Fajar Ramadhan", "role": "Site Reliability Engineer", "dummy": true, "avatar": "https://raw.githubusercontent.com/BaseMax/free-user-avatars/main/png-transparent/4b59f1b8af326b6381c39ab29c3612d6.png" },
+    { "id": "speaker-08", "name": "Intan Permata", "role": "UX Researcher", "dummy": true, "avatar": "https://raw.githubusercontent.com/BaseMax/free-user-avatars/main/png-transparent/60467e1ae6f97acb8964f5aa617c7ecb.png" },
+    { "id": "speaker-09", "name": "Yoga Saputra", "role": "Mobile Engineer", "dummy": true, "avatar": "https://raw.githubusercontent.com/BaseMax/free-user-avatars/main/png-transparent/69c04d9c4dc60b59bac65938e070e7cf.png" },
+    { "id": "speaker-10", "name": "Lestari Rahmawati", "role": "Data Engineer", "dummy": true, "avatar": "https://raw.githubusercontent.com/BaseMax/free-user-avatars/main/png-transparent/70a23294beb91b4ad5a439e2c6ea5a6d.png" },
+    { "id": "speaker-11", "name": "Bima Arya", "role": "Security Engineer", "dummy": true, "avatar": "https://raw.githubusercontent.com/BaseMax/free-user-avatars/main/png-transparent/7c9062905b4ce3d276dfffd2b34bbb49.png" },
+    { "id": "speaker-12", "name": "Putri Maharani", "role": "Community Manager", "dummy": true, "avatar": "https://raw.githubusercontent.com/BaseMax/free-user-avatars/main/png-transparent/897cda132d24997b106d57ccd0530927.png" },
+    { "id": "speaker-13", "name": "Arif Setiawan", "role": "DevOps Engineer", "dummy": true, "avatar": "https://raw.githubusercontent.com/BaseMax/free-user-avatars/main/png-transparent/944c5ba154e0489274504f38d01bcfaf.png" },
+    { "id": "speaker-14", "name": "Melati Handayani", "role": "Accessibility Specialist", "dummy": true, "avatar": "https://raw.githubusercontent.com/BaseMax/free-user-avatars/main/png-transparent/a47cfeaf97371ec735a870781978fcf5.png" },
+    { "id": "speaker-15", "name": "Dimas Kurniawan", "role": "Staff Engineer", "dummy": true, "avatar": "https://raw.githubusercontent.com/BaseMax/free-user-avatars/main/png-transparent/b8c1cb5042e9b54e27d18d6ecfb46087.png" },
+    { "id": "speaker-16", "name": "Ayu Larasati", "role": "Product Manager", "dummy": true, "avatar": "https://raw.githubusercontent.com/BaseMax/free-user-avatars/main/png-transparent/bc8e6056aa877de4ae5ab1321f776ade.png" },
+    { "id": "speaker-17", "name": "Hendra Wijaya", "role": "Embedded Engineer", "dummy": true, "avatar": "https://raw.githubusercontent.com/BaseMax/free-user-avatars/main/png-transparent/cacf6ab4ea79648699479021e7892224.png" },
+    { "id": "speaker-18", "name": "Citra Dewanti", "role": "Design Engineer", "dummy": true, "avatar": "https://raw.githubusercontent.com/BaseMax/free-user-avatars/main/png-transparent/d7d9e6977ad4053c3dfab772ba1d2c1f.png" },
+    { "id": "speaker-19", "name": "Galih Pambudi", "role": "Open Source Maintainer", "dummy": true, "avatar": "https://raw.githubusercontent.com/BaseMax/free-user-avatars/main/png-transparent/ed7055b68adec22bfa8a88d441e83e9a.png" },
+    { "id": "speaker-20", "name": "Rani Febriani", "role": "Technical Writer", "dummy": true, "avatar": "https://raw.githubusercontent.com/BaseMax/free-user-avatars/main/png-transparent/f0fb14746f3fc6020a0e1afdd089a4fb.png" }
+  ]
+}

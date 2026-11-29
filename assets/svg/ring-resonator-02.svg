@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+<title>ring-resonator-02</title>
+<defs><linearGradient id="g0" x1="0.26" y1="0.06" x2="0.74" y2="0.94"><stop offset="0" stop-color="#0368FB"/><stop offset="0.5" stop-color="#009D67"/></linearGradient></defs>
+  <path d="M 286.12 336.25 A 70 70 0 1 1 333.47 287.3" stroke="url(#g0)" stroke-width="16" stroke-linecap="round" opacity="0.95"/>
+  <path d="M 354.64 188.8 A 119.83 119.83 0 1 1 309.52 157.67" stroke="url(#g0)" stroke-width="20" stroke-linecap="round" opacity="0.9"/>
+  <path d="M 434.15 212.05 A 177.78 177.78 0 1 1 323.02 100.93" stroke="url(#g0)" stroke-width="20" stroke-linecap="round" opacity="0.87"/>
+  <circle cx="265.84" cy="269.26" r="14" fill="#000000"/>
+</svg>

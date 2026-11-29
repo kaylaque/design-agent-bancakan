@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+<title>connected-nodes-01</title>
+<defs><linearGradient id="g0" x1="0.12" y1="0.18" x2="0.88" y2="0.82"><stop offset="0" stop-color="#CBF94E"/><stop offset="0.5" stop-color="#7443FA"/></linearGradient></defs>
+  <path d="M 426.04 236.39 Q 331.85 281.04 338.81 359.09" stroke="url(#g0)" stroke-width="10" stroke-linecap="round"/>
+  <path d="M 338.81 359.09 Q 273.75 328.77 232.35 395.46" stroke="url(#g0)" stroke-width="12" stroke-linecap="round"/>
+  <path d="M 232.35 395.46 Q 203.2 316.84 103.66 319.33" stroke="url(#g0)" stroke-width="12" stroke-linecap="round"/>
+  <path d="M 103.66 319.33 Q 164.21 254.47 102.38 187.58" stroke="url(#g0)" stroke-width="12" stroke-linecap="round"/>
+  <path d="M 102.38 187.58 Q 200.11 200.31 223.32 138.79" stroke="url(#g0)" stroke-width="10" stroke-linecap="round"/>
+  <path d="M 223.32 138.79 Q 272.8 193.5 344.69 164.87" stroke="url(#g0)" stroke-width="10" stroke-linecap="round"/>
+  <path d="M 344.69 164.87 Q 333.62 222.78 426.04 236.39" stroke="url(#g0)" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="426.04" cy="236.39" r="22" fill="#FDF5EB" stroke="url(#g0)" stroke-width="8"/>
+  <circle cx="338.81" cy="359.09" r="22" fill="#FDF5EB" stroke="url(#g0)" stroke-width="8"/>
+  <circle cx="232.35" cy="395.46" r="18" fill="#FDF5EB" stroke="url(#g0)" stroke-width="8"/>
+  <circle cx="103.66" cy="319.33" r="18" fill="#FDF5EB" stroke="url(#g0)" stroke-width="8"/>
+  <circle cx="102.38" cy="187.58" r="26" fill="#FDF5EB" stroke="url(#g0)" stroke-width="8"/>
+  <circle cx="223.32" cy="138.79" r="18" fill="#FDF5EB" stroke="url(#g0)" stroke-width="8"/>
+  <circle cx="344.69" cy="164.87" r="22" fill="#FDF5EB" stroke="url(#g0)" stroke-width="8"/>
+</svg>

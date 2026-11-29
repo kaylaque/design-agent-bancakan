@@ -1,0 +1,26 @@
+# OS / editor
+.DS_Store
+*.swp
+
+# Dependencies
+node_modules/
+.venv/
+__pycache__/
+
+# External kits — installed per README, never vendored
+vendor/
+.agents/
+.claude/
+
+# Secrets — MCP keys live in the user config, never here
+.env
+.env.*
+.mcp.json
+*.key
+
+# Blender scratch
+*.blend1
+assets/renders/tmp/
+
+# duplicated reference (committed copy lives at references/living-circuits.png)
+/moodboard.png

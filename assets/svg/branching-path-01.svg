@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+<title>branching-path-01</title>
+<defs><linearGradient id="g0" x1="0.49" y1="0" x2="0.51" y2="1"><stop offset="0" stop-color="#009D67"/><stop offset="0.5" stop-color="#0368FB"/></linearGradient></defs>
+  <path d="M 237.03 484 Q 237.03 283.58 237.03 283.58" stroke="url(#g0)" stroke-width="40.8" stroke-linecap="round"/>
+  <path d="M 237.03 283.58 Q 237.03 164.55 165.09 164.55" stroke="url(#g0)" stroke-width="28.56" stroke-linecap="round"/>
+  <path d="M 165.09 164.55 Q 165.09 109.46 87.89 109.46" stroke="url(#g0)" stroke-width="19.99" stroke-linecap="round"/>
+  <path d="M 165.09 164.55 Q 165.09 74.31 143.91 74.31" stroke="url(#g0)" stroke-width="18.85" stroke-linecap="round"/>
+  <path d="M 237.03 283.58 Q 237.03 153.76 302.95 153.76" stroke="url(#g0)" stroke-width="26.93" stroke-linecap="round"/>
+  <path d="M 302.95 153.76 Q 302.95 54.31 310.08 54.31" stroke="url(#g0)" stroke-width="18.85" stroke-linecap="round"/>
+  <path d="M 302.95 153.76 Q 302.95 75.17 379.49 75.17" stroke="url(#g0)" stroke-width="17.77" stroke-linecap="round"/>
+</svg>

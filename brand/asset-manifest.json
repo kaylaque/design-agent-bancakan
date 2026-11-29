@@ -1,0 +1,87 @@
+{
+  "$schema": "bancakan-assets/1",
+  "meta": {
+    "updated": "2026-11-29",
+    "rule": "assetId is stable; penpotComponent is filled when the asset is built as a Penpot library component (null = not yet in Penpot)"
+  },
+  "supplied": [
+    {
+      "assetId": "brand-mark-bancakan",
+      "role": "primary event mark",
+      "source": "https://raw.githubusercontent.com/JogjaDevs/asset/main/logobancakan26.png",
+      "intrinsic": "1254x1254 png, alpha",
+      "usage": "light surfaces; never recolored, never retyped",
+      "penpotComponent": null,
+      "status": "verified-fetchable"
+    },
+    {
+      "assetId": "brand-lockup-jogjadevs-dark",
+      "role": "organiser lockup, white mark + wordmark, vertical",
+      "source": "https://raw.githubusercontent.com/JogjaDevs/asset/main/JogjaDevs-white.png",
+      "intrinsic": "772x1356 png, alpha",
+      "usage": "dark surfaces only",
+      "penpotComponent": null,
+      "status": "verified-fetchable"
+    },
+    {
+      "assetId": "brand-lockup-jogjadevs",
+      "role": "organiser colour lockup",
+      "source": "https://raw.githubusercontent.com/JogjaDevs/asset/main/JogjaDevs-logo.png",
+      "intrinsic": "unverified",
+      "usage": "light surfaces",
+      "penpotComponent": null,
+      "status": "listed-only"
+    },
+    {
+      "assetId": "brand-mark-jogjadevs-notext",
+      "role": "organiser mark, no wordmark",
+      "source": "https://raw.githubusercontent.com/JogjaDevs/asset/main/JogjaDevs-LogoNoText.png",
+      "intrinsic": "unverified",
+      "usage": "favicons, tight spaces",
+      "penpotComponent": null,
+      "status": "listed-only"
+    },
+    {
+      "assetId": "moodboard-living-circuits",
+      "role": "creative-direction reference",
+      "source": "references/living-circuits.png",
+      "intrinsic": "1465x991 png",
+      "usage": "evaluation reference only; never shipped in collateral",
+      "penpotComponent": null,
+      "status": "in-repo"
+    },
+    {
+      "assetId": "speaker-avatars-dummy",
+      "role": "20 placeholder portraits",
+      "source": "https://github.com/BaseMax/free-user-avatars/tree/main/png-transparent",
+      "intrinsic": "~square png, 20 files, every 5th sorted file",
+      "usage": "development only; licence unverified; replace before publication",
+      "penpotComponent": null,
+      "status": "verified-fetchable"
+    }
+  ],
+  "generated": [
+    {
+      "assetId": "glyph-set-24",
+      "role": "procedural photonic glyphs",
+      "source": "scripts/gen/svg_glyphs.py",
+      "location": "assets/svg/*.svg + manifest.json + index.html",
+      "families": ["infinity-loop", "ring-resonator", "waveguide", "optical-splitter",
+                   "radial-flower", "connected-nodes", "branching-path", "wafer-pattern", "ribbon"],
+      "count": 24,
+      "deterministic": true,
+      "penpotComponent": null,
+      "status": "generated-and-verified"
+    },
+    {
+      "assetId": "ribbon-hero-12",
+      "role": "3D hero ribbons, transparent PNG",
+      "source": "scripts/gen/blender_ribbons.py",
+      "location": "assets/renders/",
+      "count": 0,
+      "deterministic": true,
+      "penpotComponent": null,
+      "status": "blocked-blender-missing"
+    }
+  ]
+}
