@@ -1,0 +1,13 @@
+{
+  "assetId": "photonic-bloom",
+  "revision": "rev00",
+  "stage": "gray",
+  "controlPath": "master_paths(name)",
+  "widths": 0.92,
+  "crossSection": "rounded elliptical sweep",
+  "rotationMinimizingFrames": true,
+  "arcLengthUV": "RibbonUV.u",
+  "materialPreset": null,
+  "resolution": 480,
+  "seed": 2026
+}

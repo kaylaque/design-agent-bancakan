@@ -1,0 +1,141 @@
+{
+  "assetId": "resonator",
+  "revision": "rev03",
+  "stage": "materials",
+  "materialSet": "mat01",
+  "sourceScene": "assets/3d/candidates/resonator-rev03.blend",
+  "resolution": 360,
+  "cameraAndLighting": "unchanged from approved gray source scene",
+  "colorManagement": "source scene AgX",
+  "variants": [
+    {
+      "preset": "satin-optical-acrylic",
+      "png": "assets/3d/candidates/resonator-rev03-material-mat01-satin-optical-acrylic.png",
+      "settings": {
+        "roughness": 0.14,
+        "metallic": 0.08,
+        "transmission": 0.04,
+        "ior": 1.46,
+        "subsurface": 0.0,
+        "coat": 0.34,
+        "coatRoughness": 0.14
+      },
+      "thinFilm": null,
+      "uvRamp": "Bancakan moodboard primitive palette",
+      "stops": [
+        {
+          "position": 0.0,
+          "token": "blue",
+          "hex": "#0368FB"
+        },
+        {
+          "position": 0.25,
+          "token": "purple",
+          "hex": "#7443FA"
+        },
+        {
+          "position": 0.5,
+          "token": "coral",
+          "hex": "#F36B55"
+        },
+        {
+          "position": 0.75,
+          "token": "lime",
+          "hex": "#CBF94E"
+        },
+        {
+          "position": 1.0,
+          "token": "blue",
+          "hex": "#0368FB"
+        }
+      ]
+    },
+    {
+      "preset": "translucent-silicone",
+      "png": "assets/3d/candidates/resonator-rev03-material-mat01-translucent-silicone.png",
+      "settings": {
+        "roughness": 0.58,
+        "metallic": 0,
+        "transmission": 0.35,
+        "ior": 1.4,
+        "subsurface": 0.18,
+        "coat": 0.02,
+        "coatRoughness": 0.42
+      },
+      "thinFilm": null,
+      "uvRamp": "Bancakan moodboard primitive palette",
+      "stops": [
+        {
+          "position": 0.0,
+          "token": "blue",
+          "hex": "#0368FB"
+        },
+        {
+          "position": 0.25,
+          "token": "purple",
+          "hex": "#7443FA"
+        },
+        {
+          "position": 0.5,
+          "token": "coral",
+          "hex": "#F36B55"
+        },
+        {
+          "position": 0.75,
+          "token": "lime",
+          "hex": "#CBF94E"
+        },
+        {
+          "position": 1.0,
+          "token": "blue",
+          "hex": "#0368FB"
+        }
+      ]
+    },
+    {
+      "preset": "dichroic-glass",
+      "png": "assets/3d/candidates/resonator-rev03-material-mat01-dichroic-glass.png",
+      "settings": {
+        "roughness": 0.08,
+        "metallic": 0.2,
+        "transmission": 0.68,
+        "ior": 1.52,
+        "subsurface": 0.0,
+        "coat": 0.18,
+        "coatRoughness": 0.12
+      },
+      "thinFilm": {
+        "thicknessNm": 430,
+        "ior": 1.33
+      },
+      "uvRamp": "Bancakan moodboard primitive palette",
+      "stops": [
+        {
+          "position": 0.0,
+          "token": "blue",
+          "hex": "#0368FB"
+        },
+        {
+          "position": 0.25,
+          "token": "purple",
+          "hex": "#7443FA"
+        },
+        {
+          "position": 0.5,
+          "token": "coral",
+          "hex": "#F36B55"
+        },
+        {
+          "position": 0.75,
+          "token": "lime",
+          "hex": "#CBF94E"
+        },
+        {
+          "position": 1.0,
+          "token": "blue",
+          "hex": "#0368FB"
+        }
+      ]
+    }
+  ]
+}

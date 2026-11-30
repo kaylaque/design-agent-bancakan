@@ -19,7 +19,7 @@
       "family": "infinity-loop",
       "seed": 2127,
       "file": "assets/svg/infinity-loop-01.svg",
-      "sha256_16": "2ce3c4e097222459",
+      "sha256_16": "653605b7baf5fb3c",
       "colors": [
         "coral",
         "lime",
@@ -36,7 +36,7 @@
       "family": "infinity-loop",
       "seed": 2228,
       "file": "assets/svg/infinity-loop-02.svg",
-      "sha256_16": "55eb9f09f0c4714b",
+      "sha256_16": "11998092c905c802",
       "colors": [
         "blue",
         "green",
@@ -53,7 +53,7 @@
       "family": "infinity-loop",
       "seed": 2329,
       "file": "assets/svg/infinity-loop-03.svg",
-      "sha256_16": "9f0244374c4a36a7",
+      "sha256_16": "f28100950d834789",
       "colors": [
         "coral",
         "green",
@@ -70,7 +70,7 @@
       "family": "ring-resonator",
       "seed": 2430,
       "file": "assets/svg/ring-resonator-01.svg",
-      "sha256_16": "52b3c769c3e1541e",
+      "sha256_16": "47fa5d95de811c10",
       "colors": [
         "coral",
         "lime"
@@ -86,7 +86,7 @@
       "family": "ring-resonator",
       "seed": 2531,
       "file": "assets/svg/ring-resonator-02.svg",
-      "sha256_16": "ae234fefc2e5b630",
+      "sha256_16": "260d04d2bedef6b1",
       "colors": [
         "blue",
         "green"
@@ -102,7 +102,7 @@
       "family": "ring-resonator",
       "seed": 2632,
       "file": "assets/svg/ring-resonator-03.svg",
-      "sha256_16": "2e611573b34084b4",
+      "sha256_16": "880cdb854ec70661",
       "colors": [
         "blue",
         "green"
@@ -118,7 +118,7 @@
       "family": "waveguide",
       "seed": 2733,
       "file": "assets/svg/waveguide-01.svg",
-      "sha256_16": "773cd23828068ee9",
+      "sha256_16": "53f6b69cfb4bb466",
       "colors": [
         "green",
         "purple"
@@ -134,7 +134,7 @@
       "family": "waveguide",
       "seed": 2834,
       "file": "assets/svg/waveguide-02.svg",
-      "sha256_16": "39cf3565f19d567a",
+      "sha256_16": "0eb6cc4e5580b9e6",
       "colors": [
         "green",
         "purple"
@@ -150,7 +150,7 @@
       "family": "waveguide",
       "seed": 2935,
       "file": "assets/svg/waveguide-03.svg",
-      "sha256_16": "6d15b49e2d51969f",
+      "sha256_16": "cc8cd9888e97662b",
       "colors": [
         "blue",
         "lime"
@@ -166,7 +166,7 @@
       "family": "optical-splitter",
       "seed": 3036,
       "file": "assets/svg/optical-splitter-01.svg",
-      "sha256_16": "9da232e286c8ec3d",
+      "sha256_16": "795c15b242b44f0f",
       "colors": [
         "green",
         "purple"
@@ -182,7 +182,7 @@
       "family": "optical-splitter",
       "seed": 3137,
       "file": "assets/svg/optical-splitter-02.svg",
-      "sha256_16": "2b58f4570ca0339b",
+      "sha256_16": "c0eb8d1e97ff78c9",
       "colors": [
         "coral",
         "lime"
@@ -198,7 +198,7 @@
       "family": "optical-splitter",
       "seed": 3238,
       "file": "assets/svg/optical-splitter-03.svg",
-      "sha256_16": "97edefab2129d01b",
+      "sha256_16": "963c500f0bc2c941",
       "colors": [
         "blue",
         "coral"
@@ -214,7 +214,7 @@
       "family": "radial-flower",
       "seed": 3339,
       "file": "assets/svg/radial-flower-01.svg",
-      "sha256_16": "af47b34590ab1c79",
+      "sha256_16": "25fd8f494b79c48e",
       "colors": [
         "coral",
         "purple"
@@ -230,7 +230,7 @@
       "family": "radial-flower",
       "seed": 3440,
       "file": "assets/svg/radial-flower-02.svg",
-      "sha256_16": "68546f053a4f5cd2",
+      "sha256_16": "33eb44c920fa5a23",
       "colors": [
         "coral",
         "lime"
@@ -246,7 +246,7 @@
       "family": "radial-flower",
       "seed": 3541,
       "file": "assets/svg/radial-flower-03.svg",
-      "sha256_16": "7bff30ff627f5d89",
+      "sha256_16": "51f7865a712724f0",
       "colors": [
         "coral",
         "green"
@@ -262,7 +262,7 @@
       "family": "connected-nodes",
       "seed": 3642,
       "file": "assets/svg/connected-nodes-01.svg",
-      "sha256_16": "a0d82b8ce9f71e04",
+      "sha256_16": "2364d3194f96c7da",
       "colors": [
         "lime",
         "purple"
@@ -278,7 +278,7 @@
       "family": "connected-nodes",
       "seed": 3743,
       "file": "assets/svg/connected-nodes-02.svg",
-      "sha256_16": "08529caa7df4aed6",
+      "sha256_16": "db2e43da5f201992",
       "colors": [
         "blue",
         "purple"
@@ -294,7 +294,7 @@
       "family": "connected-nodes",
       "seed": 3844,
       "file": "assets/svg/connected-nodes-03.svg",
-      "sha256_16": "69d3b207fb64b41c",
+      "sha256_16": "367f9fe7ed9ec345",
       "colors": [
         "blue",
         "coral"
@@ -310,7 +310,7 @@
       "family": "branching-path",
       "seed": 3945,
       "file": "assets/svg/branching-path-01.svg",
-      "sha256_16": "532d38bf097eaec5",
+      "sha256_16": "b446520952cdb22f",
       "colors": [
         "blue",
         "green"
@@ -326,7 +326,7 @@
       "family": "branching-path",
       "seed": 4046,
       "file": "assets/svg/branching-path-02.svg",
-      "sha256_16": "3d291b6173c10f08",
+      "sha256_16": "dce3018745a5cb1e",
       "colors": [
         "coral",
         "lime"
@@ -342,7 +342,7 @@
       "family": "wafer-pattern",
       "seed": 4147,
       "file": "assets/svg/wafer-pattern-01.svg",
-      "sha256_16": "e416ed5e1b862677",
+      "sha256_16": "e6d0df04e65d263e",
       "colors": [
         "green",
         "lime"
@@ -358,7 +358,7 @@
       "family": "wafer-pattern",
       "seed": 4248,
       "file": "assets/svg/wafer-pattern-02.svg",
-      "sha256_16": "aeaa89110ec0fdd1",
+      "sha256_16": "278b58c0698624eb",
       "colors": [
         "blue",
         "purple"
@@ -374,7 +374,7 @@
       "family": "ribbon",
       "seed": 4349,
       "file": "assets/svg/ribbon-01.svg",
-      "sha256_16": "de57af3b716a55a1",
+      "sha256_16": "5ed0342cd9f0cb64",
       "colors": [
         "coral",
         "lime",
@@ -391,7 +391,7 @@
       "family": "ribbon",
       "seed": 4450,
       "file": "assets/svg/ribbon-02.svg",
-      "sha256_16": "d7094134911c0c4d",
+      "sha256_16": "ffa59f73dcc163a9",
       "colors": [
         "blue",
         "lime",

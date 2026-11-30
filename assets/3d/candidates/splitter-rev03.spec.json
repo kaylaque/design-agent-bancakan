@@ -1,0 +1,48 @@
+{
+  "assetId": "splitter",
+  "revision": "rev03",
+  "stage": "gray",
+  "generatorScript": "scripts/gen/blender_ribbons.py",
+  "generatorVersion": "swept-mesh-v2",
+  "deterministic": true,
+  "geometry": {
+    "construction": "three tapered waveguide arms and central ellipsoidal hub joined by exact boolean union",
+    "trunkWidthProfile": [
+      0.48,
+      0.52,
+      0.46
+    ],
+    "branchWidthProfile": [
+      0.46,
+      0.52,
+      0.72
+    ],
+    "roundedEndCaps": true,
+    "junction": "watertight exact union"
+  },
+  "widths": [
+    [
+      0.48,
+      0.52,
+      0.46
+    ],
+    [
+      0.46,
+      0.52,
+      0.72
+    ],
+    [
+      0.46,
+      0.52,
+      0.72
+    ]
+  ],
+  "thickness": "0.30 * width",
+  "crossSection": "rounded elliptical sweep",
+  "rotationMinimizingFrames": true,
+  "closedLoopFrameCorrection": true,
+  "closedLoopTwist": "sinusoidal periodic offset",
+  "arcLengthUV": "RibbonUV.u with explicit wrap at closed seam",
+  "materialPreset": null,
+  "resolution": 360
+}

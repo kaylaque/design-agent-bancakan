@@ -1,0 +1,112 @@
+{
+  "assetId": "infinity-twist",
+  "revision": "rev03",
+  "stage": "lighting-camera",
+  "lookdevSet": "look01",
+  "materialPreset": "dichroic-glass",
+  "sourceScene": "assets/3d/candidates/infinity-twist-rev03.blend",
+  "resolution": 360,
+  "renderSettings": "same Cycles samples and AgX transform as source",
+  "rigs": {
+    "balanced": {
+      "key": [
+        [
+          4,
+          -4,
+          7
+        ],
+        900,
+        5
+      ],
+      "fill": [
+        [
+          -5,
+          1,
+          5
+        ],
+        500,
+        6
+      ],
+      "rim": [
+        [
+          0,
+          5,
+          4
+        ],
+        700,
+        4
+      ]
+    },
+    "softbox": {
+      "key": [
+        [
+          4,
+          -4,
+          7
+        ],
+        1100,
+        7
+      ],
+      "fill": [
+        [
+          -5,
+          1,
+          5
+        ],
+        850,
+        8
+      ],
+      "rim": [
+        [
+          0,
+          5,
+          4
+        ],
+        900,
+        6
+      ]
+    },
+    "top": {
+      "location": [
+        0,
+        0,
+        12
+      ],
+      "orthoScale": 7.8
+    },
+    "oblique": {
+      "location": [
+        7,
+        -9,
+        13
+      ],
+      "orthoScale": 8.8
+    }
+  },
+  "renders": [
+    {
+      "setup": "top-balanced",
+      "cameraRig": "top",
+      "lightingRig": "balanced",
+      "png": "assets/3d/candidates/infinity-twist-rev03-lookdev-look01-dichroic-glass-top-balanced.png"
+    },
+    {
+      "setup": "oblique-balanced",
+      "cameraRig": "oblique",
+      "lightingRig": "balanced",
+      "png": "assets/3d/candidates/infinity-twist-rev03-lookdev-look01-dichroic-glass-oblique-balanced.png"
+    },
+    {
+      "setup": "top-softbox",
+      "cameraRig": "top",
+      "lightingRig": "softbox",
+      "png": "assets/3d/candidates/infinity-twist-rev03-lookdev-look01-dichroic-glass-top-softbox.png"
+    },
+    {
+      "setup": "oblique-softbox",
+      "cameraRig": "oblique",
+      "lightingRig": "softbox",
+      "png": "assets/3d/candidates/infinity-twist-rev03-lookdev-look01-dichroic-glass-oblique-softbox.png"
+    }
+  ]
+}

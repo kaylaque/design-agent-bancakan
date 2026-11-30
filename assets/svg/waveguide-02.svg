@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
 <title>waveguide-02</title>
-<defs><linearGradient id="g0" x1="0" y1="0.5" x2="1" y2="0.5"><stop offset="0" stop-color="#7443FA"/><stop offset="0.5" stop-color="#009D67"/></linearGradient></defs>
-  <path d="M 24 166.67 H 161.19 Q 264.28 166.67 264.28 269.76 V 488" stroke="url(#g0)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M 24 226.22 H 163.78 Q 266.87 226.22 266.87 329.32 V 488" stroke="url(#g0)" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M 24 285.78 H 133.52 Q 236.61 285.78 236.61 388.87 V 488" stroke="url(#g0)" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M 24 345.33 H 152.55 Q 255.64 345.33 255.64 448.42 V 488" stroke="url(#g0)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+<defs><linearGradient id="waveguide_02_waveguide_02_g0" x1="0" y1="0.5" x2="1" y2="0.5"><stop offset="0%" stop-color="#7443FA"/><stop offset="100%" stop-color="#009D67"/></linearGradient></defs>
+  <path d="M 24 166.67 H 161.19 Q 264.28 166.67 264.28 269.76 V 488" stroke="url(#waveguide_02_waveguide_02_g0)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 24 226.22 H 163.78 Q 266.87 226.22 266.87 329.32 V 488" stroke="url(#waveguide_02_waveguide_02_g0)" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 24 285.78 H 133.52 Q 236.61 285.78 236.61 388.87 V 488" stroke="url(#waveguide_02_waveguide_02_g0)" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 24 345.33 H 152.55 Q 255.64 345.33 255.64 448.42 V 488" stroke="url(#waveguide_02_waveguide_02_g0)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

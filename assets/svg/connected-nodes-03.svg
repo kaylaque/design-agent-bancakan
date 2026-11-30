@@ -1,18 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
 <title>connected-nodes-03</title>
-<defs><linearGradient id="g0" x1="0" y1="0.45" x2="1" y2="0.55"><stop offset="0" stop-color="#0368FB"/><stop offset="0.5" stop-color="#F36B55"/></linearGradient></defs>
-  <path d="M 422.3 288.29 Q 334.9 296.74 352.69 359.53" stroke="url(#g0)" stroke-width="14" stroke-linecap="round"/>
-  <path d="M 352.69 359.53 Q 269.99 322.95 205.93 375.66" stroke="url(#g0)" stroke-width="12" stroke-linecap="round"/>
-  <path d="M 205.93 375.66 Q 200.89 307.31 122.36 307.38" stroke="url(#g0)" stroke-width="12" stroke-linecap="round"/>
-  <path d="M 122.36 307.38 Q 180.17 247.39 136.86 175.93" stroke="url(#g0)" stroke-width="12" stroke-linecap="round"/>
-  <path d="M 136.86 175.93 Q 208.07 193.98 215.37 129.33" stroke="url(#g0)" stroke-width="10" stroke-linecap="round"/>
-  <path d="M 215.37 129.33 Q 283.21 184.95 387.32 145.84" stroke="url(#g0)" stroke-width="12" stroke-linecap="round"/>
-  <path d="M 387.32 145.84 Q 345.29 232.64 422.3 288.29" stroke="url(#g0)" stroke-width="10" stroke-linecap="round"/>
-  <circle cx="422.3" cy="288.29" r="22" fill="#FDF5EB" stroke="url(#g0)" stroke-width="8"/>
-  <circle cx="352.69" cy="359.53" r="18" fill="#FDF5EB" stroke="url(#g0)" stroke-width="8"/>
-  <circle cx="205.93" cy="375.66" r="26" fill="#FDF5EB" stroke="url(#g0)" stroke-width="8"/>
-  <circle cx="122.36" cy="307.38" r="18" fill="#FDF5EB" stroke="url(#g0)" stroke-width="8"/>
-  <circle cx="136.86" cy="175.93" r="18" fill="#FDF5EB" stroke="url(#g0)" stroke-width="8"/>
-  <circle cx="215.37" cy="129.33" r="22" fill="#FDF5EB" stroke="url(#g0)" stroke-width="8"/>
-  <circle cx="387.32" cy="145.84" r="18" fill="#FDF5EB" stroke="url(#g0)" stroke-width="8"/>
+<defs><linearGradient id="connected_nodes_03_connected_nodes_03_g0" x1="0" y1="0.45" x2="1" y2="0.55"><stop offset="0%" stop-color="#0368FB"/><stop offset="100%" stop-color="#F36B55"/></linearGradient></defs>
+  <path d="M 422.3 288.29 Q 334.9 296.74 352.69 359.53" stroke="url(#connected_nodes_03_connected_nodes_03_g0)" stroke-width="14" stroke-linecap="round"/>
+  <path d="M 352.69 359.53 Q 269.99 322.95 205.93 375.66" stroke="url(#connected_nodes_03_connected_nodes_03_g0)" stroke-width="12" stroke-linecap="round"/>
+  <path d="M 205.93 375.66 Q 200.89 307.31 122.36 307.38" stroke="url(#connected_nodes_03_connected_nodes_03_g0)" stroke-width="12" stroke-linecap="round"/>
+  <path d="M 122.36 307.38 Q 180.17 247.39 136.86 175.93" stroke="url(#connected_nodes_03_connected_nodes_03_g0)" stroke-width="12" stroke-linecap="round"/>
+  <path d="M 136.86 175.93 Q 208.07 193.98 215.37 129.33" stroke="url(#connected_nodes_03_connected_nodes_03_g0)" stroke-width="10" stroke-linecap="round"/>
+  <path d="M 215.37 129.33 Q 283.21 184.95 387.32 145.84" stroke="url(#connected_nodes_03_connected_nodes_03_g0)" stroke-width="12" stroke-linecap="round"/>
+  <path d="M 387.32 145.84 Q 345.29 232.64 422.3 288.29" stroke="url(#connected_nodes_03_connected_nodes_03_g0)" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="422.3" cy="288.29" r="22" fill="#FDF5EB" stroke="url(#connected_nodes_03_connected_nodes_03_g0)" stroke-width="8"/>
+  <circle cx="352.69" cy="359.53" r="18" fill="#FDF5EB" stroke="url(#connected_nodes_03_connected_nodes_03_g0)" stroke-width="8"/>
+  <circle cx="205.93" cy="375.66" r="26" fill="#FDF5EB" stroke="url(#connected_nodes_03_connected_nodes_03_g0)" stroke-width="8"/>
+  <circle cx="122.36" cy="307.38" r="18" fill="#FDF5EB" stroke="url(#connected_nodes_03_connected_nodes_03_g0)" stroke-width="8"/>
+  <circle cx="136.86" cy="175.93" r="18" fill="#FDF5EB" stroke="url(#connected_nodes_03_connected_nodes_03_g0)" stroke-width="8"/>
+  <circle cx="215.37" cy="129.33" r="22" fill="#FDF5EB" stroke="url(#connected_nodes_03_connected_nodes_03_g0)" stroke-width="8"/>
+  <circle cx="387.32" cy="145.84" r="18" fill="#FDF5EB" stroke="url(#connected_nodes_03_connected_nodes_03_g0)" stroke-width="8"/>
 </svg>

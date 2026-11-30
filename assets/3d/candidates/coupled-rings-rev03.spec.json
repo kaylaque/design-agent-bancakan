@@ -1,0 +1,39 @@
+{
+  "assetId": "coupled-rings",
+  "revision": "rev03",
+  "stage": "gray",
+  "generatorScript": "scripts/gen/blender_ribbons.py",
+  "generatorVersion": "swept-mesh-v2",
+  "deterministic": true,
+  "geometry": {
+    "construction": "two distinct coplanar ring resonators with an air gap",
+    "centerlineRadius": 0.78,
+    "centers": [
+      [
+        -1.02,
+        0,
+        0
+      ],
+      [
+        1.02,
+        0,
+        0
+      ]
+    ],
+    "width": 0.28,
+    "nominalGap": 0.2,
+    "closed": true
+  },
+  "widths": [
+    0.28,
+    0.28
+  ],
+  "thickness": "0.30 * width",
+  "crossSection": "rounded elliptical sweep",
+  "rotationMinimizingFrames": true,
+  "closedLoopFrameCorrection": true,
+  "closedLoopTwist": "sinusoidal periodic offset",
+  "arcLengthUV": "RibbonUV.u with explicit wrap at closed seam",
+  "materialPreset": null,
+  "resolution": 360
+}

@@ -1,0 +1,26 @@
+{
+  "assetId": "infinity-twist",
+  "revision": "rev03",
+  "stage": "gray",
+  "generatorScript": "scripts/gen/blender_ribbons.py",
+  "generatorVersion": "swept-mesh-v2",
+  "deterministic": true,
+  "geometry": {
+    "construction": "periodic lemniscate centerline",
+    "formula": "x=2.35cos(t)/(1+sin\u00b2(t)); y=2.35sin(t)cos(t)/(1+sin\u00b2(t)); z=0.58sin(t)",
+    "width": 0.78,
+    "closed": true,
+    "localTwistAmplitudeRadians": 0.26
+  },
+  "widths": [
+    0.78
+  ],
+  "thickness": "0.30 * width",
+  "crossSection": "rounded elliptical sweep",
+  "rotationMinimizingFrames": true,
+  "closedLoopFrameCorrection": true,
+  "closedLoopTwist": "sinusoidal periodic offset",
+  "arcLengthUV": "RibbonUV.u with explicit wrap at closed seam",
+  "materialPreset": null,
+  "resolution": 360
+}

@@ -1,0 +1,36 @@
+{
+  "assetId": "photonic-bloom",
+  "revision": "rev03",
+  "stage": "gray",
+  "generatorScript": "scripts/gen/blender_ribbons.py",
+  "generatorVersion": "swept-mesh-v2",
+  "deterministic": true,
+  "geometry": {
+    "construction": "8 closed elliptical petal loops around a closed hub resonator",
+    "petals": 8,
+    "petalCenterRadius": 1.18,
+    "petalRadialRadius": 0.62,
+    "petalTangentialRadius": 0.4,
+    "hubRadius": 0.34,
+    "closed": true
+  },
+  "widths": [
+    0.22,
+    0.22,
+    0.22,
+    0.22,
+    0.22,
+    0.22,
+    0.22,
+    0.22,
+    0.16
+  ],
+  "thickness": "0.30 * width",
+  "crossSection": "rounded elliptical sweep",
+  "rotationMinimizingFrames": true,
+  "closedLoopFrameCorrection": true,
+  "closedLoopTwist": "sinusoidal periodic offset",
+  "arcLengthUV": "RibbonUV.u with explicit wrap at closed seam",
+  "materialPreset": null,
+  "resolution": 360
+}

@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
 <title>branching-path-02</title>
-<defs><linearGradient id="g0" x1="0.15" y1="0.14" x2="0.85" y2="0.86"><stop offset="0" stop-color="#CBF94E"/><stop offset="0.5" stop-color="#F36B55"/></linearGradient></defs>
-  <path d="M 261.72 484 Q 261.72 272.75 261.72 272.75" stroke="url(#g0)" stroke-width="34" stroke-linecap="round"/>
-  <path d="M 261.72 272.75 Q 261.72 138.6 189.63 138.6" stroke="url(#g0)" stroke-width="23.8" stroke-linecap="round"/>
-  <path d="M 189.63 138.6 Q 189.63 73.62 91.46 73.62" stroke="url(#g0)" stroke-width="16.66" stroke-linecap="round"/>
-  <path d="M 189.63 138.6 Q 189.63 28.1 185.86 28.1" stroke="url(#g0)" stroke-width="15.71" stroke-linecap="round"/>
-  <path d="M 261.72 272.75 Q 261.72 142.52 316.24 142.52" stroke="url(#g0)" stroke-width="22.44" stroke-linecap="round"/>
-  <path d="M 316.24 142.52 Q 316.24 40.65 312.35 40.65" stroke="url(#g0)" stroke-width="15.71" stroke-linecap="round"/>
-  <path d="M 316.24 142.52 Q 316.24 78.51 389.66 78.51" stroke="url(#g0)" stroke-width="14.81" stroke-linecap="round"/>
+<defs><linearGradient id="branching_path_02_branching_path_02_g0" x1="0.15" y1="0.14" x2="0.85" y2="0.86"><stop offset="0%" stop-color="#CBF94E"/><stop offset="100%" stop-color="#F36B55"/></linearGradient></defs>
+  <path d="M 261.72 484 Q 261.72 272.75 261.72 272.75" stroke="url(#branching_path_02_branching_path_02_g0)" stroke-width="34" stroke-linecap="round"/>
+  <path d="M 261.72 272.75 Q 261.72 138.6 189.63 138.6" stroke="url(#branching_path_02_branching_path_02_g0)" stroke-width="23.8" stroke-linecap="round"/>
+  <path d="M 189.63 138.6 Q 189.63 73.62 91.46 73.62" stroke="url(#branching_path_02_branching_path_02_g0)" stroke-width="16.66" stroke-linecap="round"/>
+  <path d="M 189.63 138.6 Q 189.63 28.1 185.86 28.1" stroke="url(#branching_path_02_branching_path_02_g0)" stroke-width="15.71" stroke-linecap="round"/>
+  <path d="M 261.72 272.75 Q 261.72 142.52 316.24 142.52" stroke="url(#branching_path_02_branching_path_02_g0)" stroke-width="22.44" stroke-linecap="round"/>
+  <path d="M 316.24 142.52 Q 316.24 40.65 312.35 40.65" stroke="url(#branching_path_02_branching_path_02_g0)" stroke-width="15.71" stroke-linecap="round"/>
+  <path d="M 316.24 142.52 Q 316.24 78.51 389.66 78.51" stroke="url(#branching_path_02_branching_path_02_g0)" stroke-width="14.81" stroke-linecap="round"/>
 </svg>

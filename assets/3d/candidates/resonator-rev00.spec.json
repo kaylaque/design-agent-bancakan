@@ -1,0 +1,13 @@
+{
+  "assetId": "resonator",
+  "revision": "rev00",
+  "stage": "gray",
+  "controlPath": "master_paths(name)",
+  "widths": 1.5,
+  "crossSection": "rounded elliptical sweep",
+  "rotationMinimizingFrames": true,
+  "arcLengthUV": "RibbonUV.u",
+  "materialPreset": null,
+  "resolution": 480,
+  "seed": 2026
+}

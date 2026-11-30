@@ -64,11 +64,13 @@ class Glyph:
         self.body.append(f"<{tag} {a}/>")
 
     def linear(self, angle: float, stops: list[str]) -> str:
-        gid = f"g{len(self.defs)}"
+        if len(stops) < 2 or any(color not in PALETTE.values() for color in stops):
+            raise ValueError("gradient needs at least two approved palette colors")
+        gid = f"{self.id.replace('-', '_')}_g{len(self.defs)}"
         rad = math.radians(angle)
         x1, y1 = 0.5 - 0.5 * math.cos(rad), 0.5 - 0.5 * math.sin(rad)
         x2, y2 = 0.5 + 0.5 * math.cos(rad), 0.5 + 0.5 * math.sin(rad)
-        s = "".join(f'<stop offset="{o}" stop-color="{c}"/>' for o, c in zip((0, 0.5, 1), stops))
+        s = "".join(f'<stop offset="{r2(i * 100 / (len(stops) - 1))}%" stop-color="{c}"/>' for i, c in enumerate(stops))
         self.defs.append(
             f'<linearGradient id="{gid}" x1="{r2(x1)}" y1="{r2(y1)}" x2="{r2(x2)}" y2="{r2(y2)}">{s}</linearGradient>'
         )

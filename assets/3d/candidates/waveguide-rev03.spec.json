@@ -1,0 +1,89 @@
+{
+  "assetId": "waveguide",
+  "revision": "rev03",
+  "stage": "gray",
+  "generatorScript": "scripts/gen/blender_ribbons.py",
+  "generatorVersion": "swept-mesh-v2",
+  "deterministic": true,
+  "geometry": {
+    "construction": "smoothed S-coupler Catmull-Rom path",
+    "controls": [
+      [
+        -3,
+        -1.4,
+        0
+      ],
+      [
+        -2.5,
+        -1.4,
+        0
+      ],
+      [
+        -1.9,
+        -1.36,
+        0
+      ],
+      [
+        -1.2,
+        -1.08,
+        0
+      ],
+      [
+        -0.55,
+        -0.48,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0.55,
+        0.48,
+        0
+      ],
+      [
+        1.2,
+        1.08,
+        0
+      ],
+      [
+        1.9,
+        1.36,
+        0
+      ],
+      [
+        2.5,
+        1.4,
+        0
+      ],
+      [
+        3,
+        1.4,
+        0
+      ]
+    ],
+    "widthProfile": [
+      0.46,
+      0.52,
+      0.46
+    ],
+    "endCaps": "rounded"
+  },
+  "widths": [
+    [
+      0.46,
+      0.52,
+      0.46
+    ]
+  ],
+  "thickness": "0.30 * width",
+  "crossSection": "rounded elliptical sweep",
+  "rotationMinimizingFrames": true,
+  "closedLoopFrameCorrection": true,
+  "closedLoopTwist": "sinusoidal periodic offset",
+  "arcLengthUV": "RibbonUV.u with explicit wrap at closed seam",
+  "materialPreset": null,
+  "resolution": 360
+}

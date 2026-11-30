@@ -13,6 +13,17 @@ colors:
   brand-sky: "#01ABD9"
   brand-blue: "#0194CB"
   ink: "#000000"
+  moodboard-green: "#009D67"
+  moodboard-coral: "#F36B55"
+  moodboard-purple: "#7443FA"
+  moodboard-blue: "#0368FB"
+  moodboard-lime: "#CBF94E"
+  moodboard-peach: "#FCCCAE"
+  canvas-cream: "#FDF5EB"
+  stage-navy: "#221259"
+  chip-coral: "#FE979E"
+  chip-mint: "#DDF5AD"
+  chip-sky: "#A9E7EB"
 typography: {}
 rounded: {}
 spacing: {}

@@ -1,0 +1,33 @@
+{
+  "assetId": "splitter",
+  "revision": "rev02",
+  "stage": "gray",
+  "geometry": "procedural master_paths",
+  "widths": [
+    [
+      0.48,
+      0.52,
+      0.46
+    ],
+    [
+      0.46,
+      0.52,
+      0.72
+    ],
+    [
+      0.46,
+      0.52,
+      0.72
+    ]
+  ],
+  "thickness": "equal to width when width is a profile; otherwise 0.30 * width",
+  "crossSection": "rounded elliptical sweep",
+  "rotationMinimizingFrames": true,
+  "closedLoopFrameCorrection": true,
+  "closedLoopTwist": "sinusoidal periodic offset",
+  "arcLengthUV": "RibbonUV.u with explicit wrap at closed seam",
+  "junction": "exact boolean union",
+  "materialPreset": null,
+  "resolution": 360,
+  "seed": 2026
+}

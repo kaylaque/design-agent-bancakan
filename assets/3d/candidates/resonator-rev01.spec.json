@@ -1,0 +1,19 @@
+{
+  "assetId": "resonator",
+  "revision": "rev01",
+  "stage": "gray",
+  "geometry": "procedural master_paths",
+  "widths": [
+    1.5
+  ],
+  "thickness": "equal to width when width is a profile; otherwise 0.30 * width",
+  "crossSection": "rounded elliptical sweep",
+  "rotationMinimizingFrames": true,
+  "closedLoopFrameCorrection": true,
+  "closedLoopTwist": "sinusoidal periodic offset",
+  "arcLengthUV": "RibbonUV.u with explicit wrap at closed seam",
+  "junction": null,
+  "materialPreset": null,
+  "resolution": 360,
+  "seed": 2026
+}
