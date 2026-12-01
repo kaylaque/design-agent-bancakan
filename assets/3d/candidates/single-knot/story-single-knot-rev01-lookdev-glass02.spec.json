@@ -1,0 +1,116 @@
+{
+  "assetId": "story-single-knot",
+  "revision": "rev01",
+  "stage": "lighting-camera",
+  "lookdevSet": "glass02",
+  "materialPreset": "dichroic-glass",
+  "sourceScene": "assets/3d/candidates/single-knot/story-single-knot-rev01.blend",
+  "resolution": 512,
+  "renderSettings": "same Cycles samples and AgX transform as source",
+  "rigs": {
+    "balanced": {
+      "key": [
+        [
+          4,
+          -4,
+          7
+        ],
+        900,
+        5
+      ],
+      "fill": [
+        [
+          -5,
+          1,
+          5
+        ],
+        500,
+        6
+      ],
+      "rim": [
+        [
+          0,
+          5,
+          4
+        ],
+        700,
+        4
+      ]
+    },
+    "softbox": {
+      "key": [
+        [
+          4,
+          -4,
+          7
+        ],
+        1100,
+        7
+      ],
+      "fill": [
+        [
+          -5,
+          1,
+          5
+        ],
+        850,
+        8
+      ],
+      "rim": [
+        [
+          0,
+          5,
+          4
+        ],
+        900,
+        6
+      ]
+    },
+    "top": {
+      "location": [
+        0,
+        0,
+        12
+      ],
+      "orthoScale": "fitted per render"
+    },
+    "oblique": {
+      "location": [
+        7,
+        -9,
+        13
+      ],
+      "orthoScale": "fitted per render"
+    }
+  },
+  "renders": [
+    {
+      "setup": "top-balanced",
+      "cameraRig": "top",
+      "lightingRig": "balanced",
+      "png": "assets/3d/candidates/single-knot/story-single-knot-rev01-lookdev-glass02-dichroic-glass-top-balanced.png",
+      "orthoScale": 10.281047821044922
+    },
+    {
+      "setup": "oblique-balanced",
+      "cameraRig": "oblique",
+      "lightingRig": "balanced",
+      "png": "assets/3d/candidates/single-knot/story-single-knot-rev01-lookdev-glass02-dichroic-glass-oblique-balanced.png",
+      "orthoScale": 9.675032615661621
+    },
+    {
+      "setup": "top-softbox",
+      "cameraRig": "top",
+      "lightingRig": "softbox",
+      "png": "assets/3d/candidates/single-knot/story-single-knot-rev01-lookdev-glass02-dichroic-glass-top-softbox.png",
+      "orthoScale": 10.281047821044922
+    },
+    {
+      "setup": "oblique-softbox",
+      "cameraRig": "oblique",
+      "lightingRig": "softbox",
+      "png": "assets/3d/candidates/single-knot/story-single-knot-rev01-lookdev-glass02-dichroic-glass-oblique-softbox.png",
+      "orthoScale": 9.675032615661621
+    }
+  ]
+}

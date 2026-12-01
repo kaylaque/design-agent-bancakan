@@ -66,7 +66,8 @@ class Glyph:
     def linear(self, angle: float, stops: list[str]) -> str:
         if len(stops) < 2 or any(color not in PALETTE.values() for color in stops):
             raise ValueError("gradient needs at least two approved palette colors")
-        gid = f"{self.id.replace('-', '_')}_g{len(self.defs)}"
+        slug = self.id.replace("-", "_")
+        gid = f"{slug}_{slug}_g{len(self.defs)}"
         rad = math.radians(angle)
         x1, y1 = 0.5 - 0.5 * math.cos(rad), 0.5 - 0.5 * math.sin(rad)
         x2, y2 = 0.5 + 0.5 * math.cos(rad), 0.5 + 0.5 * math.sin(rad)

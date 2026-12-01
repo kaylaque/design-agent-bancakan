@@ -1,0 +1,29 @@
+{
+  "status": "concept study; geometry not approved",
+  "shared": {
+    "existing_assets": "Existing sinusoidal waveguide, hubbed splitter and contained open loop cannot provide the intended monumental intertwined or branching optical composition. The flat paths in these thumbnails are schematic, not optical artwork.",
+    "protected_zones": "Keep event facts and marks in the bottom 200px of the 1080 x 1350 composition; reserve at least 32px around information, preserve text legibility and protect eyes and mouths.",
+    "portrait_masks": "Dummy cutouts are internal placeholders with unverified publication rights. Preserve alpha, aspect and replaceability; no names or inferred professions."
+  },
+  "A": {
+    "shape": "Two asymmetric intertwined open loops and one small resonator, with real projected crossings and explicit over-under depth.",
+    "projected_crop": "Enter top and left, loop around central theme, exit right; retain deliberate central negative space and metadata clearance.",
+    "portrait_masks": "One lower-right middle-ground cutout, with eye and mouth region protected.",
+    "passes": ["background behind shoulders", "foreground over lower torso"],
+    "protected_zones": ["identity and complete theme", "portrait eyes and mouth", "bottom 200px metadata"]
+  },
+  "B": {
+    "shape": "One organically branching connected path joining three separate spatial regions, without a circular hub.",
+    "projected_crop": "Span the middle and lower composition with asymmetrical branching; avoid a speaker lineup and preserve type and bottom band.",
+    "portrait_masks": "Three distinct dummy cutouts at staggered heights and scales, separately replaceable.",
+    "passes": ["background behind people", "foreground across lower torsos"],
+    "protected_zones": ["EVERYONE and complete theme", "each portrait's eyes and mouth", "bottom 200px metadata"]
+  },
+  "C": {
+    "shape": "Monumental cropped loop plus three smaller bloom, resonator and splitter silhouettes; render as coherent optical family.",
+    "projected_crop": "Right edge and upper crop, descending asymmetrical glyph rhythm; retain negative space for large stacked theme.",
+    "portrait_masks": "One small dummy cutout within a loop opening, with eye and mouth region protected.",
+    "passes": ["background behind person", "foreground only where face-safe"],
+    "protected_zones": ["stacked exact theme", "portrait eyes and mouth", "cream-backed event mark", "bottom 200px metadata and white organizer mark"]
+  }
+}

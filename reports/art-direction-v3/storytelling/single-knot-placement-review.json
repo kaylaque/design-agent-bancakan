@@ -1,0 +1,84 @@
+{
+  "assets": [
+    {
+      "material": "satin-optical-acrylic",
+      "setup": "top-balanced",
+      "render": "assets/3d/candidates/single-knot/story-single-knot-rev01-lookdev-satin-final01-satin-optical-acrylic-top-balanced.png",
+      "source": "assets/3d/candidates/single-knot/story-single-knot-rev01-material-mat01-satin-optical-acrylic.blend",
+      "spec": "assets/3d/candidates/single-knot/story-single-knot-rev01-lookdev-satin-final01.spec.json",
+      "sha256": "f223dd8f7b8befe67475e79b3878912be81898a2b241eb7c2f2ece3a6cedc2c7",
+      "dimensions": [
+        1536,
+        1536
+      ],
+      "alphaBoundingBox": [
+        81,
+        324,
+        1454,
+        977
+      ],
+      "colorManagement": "AgX",
+      "status": "internal-selected-not-published"
+    },
+    {
+      "material": "satin-optical-acrylic",
+      "setup": "oblique-softbox",
+      "render": "assets/3d/candidates/single-knot/story-single-knot-rev01-lookdev-satin-final01-satin-optical-acrylic-oblique-softbox.png",
+      "source": "assets/3d/candidates/single-knot/story-single-knot-rev01-material-mat01-satin-optical-acrylic.blend",
+      "spec": "assets/3d/candidates/single-knot/story-single-knot-rev01-lookdev-satin-final01.spec.json",
+      "sha256": "0326084a3e1de68904ac76205390f7549864b239f433d8e585db222d84db03cd",
+      "dimensions": [
+        1536,
+        1536
+      ],
+      "alphaBoundingBox": [
+        81,
+        424,
+        1278,
+        1283
+      ],
+      "colorManagement": "AgX",
+      "status": "internal-selected-not-published"
+    },
+    {
+      "material": "dichroic-glass",
+      "setup": "top-balanced",
+      "render": "assets/3d/candidates/single-knot/story-single-knot-rev01-lookdev-glass-final01-dichroic-glass-top-balanced.png",
+      "source": "assets/3d/candidates/single-knot/story-single-knot-rev01-material-mat01-dichroic-glass.blend",
+      "spec": "assets/3d/candidates/single-knot/story-single-knot-rev01-lookdev-glass-final01.spec.json",
+      "sha256": "cb0e4dd1504c0a80c90a8ce2991de828c558d798c53a7db7e376077c96cfc2cf",
+      "dimensions": [
+        1536,
+        1536
+      ],
+      "alphaBoundingBox": [
+        81,
+        324,
+        1454,
+        977
+      ],
+      "colorManagement": "AgX",
+      "status": "internal-selected-not-published"
+    },
+    {
+      "material": "dichroic-glass",
+      "setup": "oblique-softbox",
+      "render": "assets/3d/candidates/single-knot/story-single-knot-rev01-lookdev-glass-final01-dichroic-glass-oblique-softbox.png",
+      "source": "assets/3d/candidates/single-knot/story-single-knot-rev01-material-mat01-dichroic-glass.blend",
+      "spec": "assets/3d/candidates/single-knot/story-single-knot-rev01-lookdev-glass-final01.spec.json",
+      "sha256": "a97a3d8c97acfc38234141bd7ae403f0454fcb0ea8882f4f64e6064630019751",
+      "dimensions": [
+        1536,
+        1536
+      ],
+      "alphaBoundingBox": [
+        81,
+        424,
+        1278,
+        1283
+      ],
+      "colorManagement": "AgX",
+      "status": "internal-selected-not-published"
+    }
+  ]
+}

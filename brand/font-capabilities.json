@@ -1,0 +1,1219 @@
+{
+  "file": {
+    "id": "3db45ae8-1dfd-81ce-8009-05370191badc",
+    "name": "New File 1"
+  },
+  "groups": {
+    "display": [
+      "Bricolage Grotesque",
+      "Syne",
+      "MuseoModerno",
+      "Outfit",
+      "Unbounded",
+      "Anybody",
+      "Climate Crisis",
+      "Dela Gothic One",
+      "Righteous",
+      "Geologica"
+    ],
+    "supporting": [
+      "Plus Jakarta Sans",
+      "Outfit",
+      "Space Grotesk",
+      "Manrope",
+      "DM Sans",
+      "Inter"
+    ],
+    "technical": [
+      "IBM Plex Mono",
+      "Space Mono",
+      "JetBrains Mono"
+    ]
+  },
+  "fonts": [
+    {
+      "requested": "Bricolage Grotesque",
+      "available": true,
+      "fontId": "gfont-bricolage-grotesque",
+      "fontFamily": "Bricolage Grotesque",
+      "variants": [
+        {
+          "name": "200",
+          "fontVariantId": "200",
+          "fontWeight": "200",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "300",
+          "fontVariantId": "300",
+          "fontWeight": "300",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "400",
+          "fontVariantId": "regular",
+          "fontWeight": "400",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "500",
+          "fontVariantId": "500",
+          "fontWeight": "500",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "600",
+          "fontVariantId": "600",
+          "fontWeight": "600",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "700",
+          "fontVariantId": "700",
+          "fontWeight": "700",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "800",
+          "fontVariantId": "800",
+          "fontWeight": "800",
+          "fontStyle": "normal"
+        }
+      ]
+    },
+    {
+      "requested": "Syne",
+      "available": true,
+      "fontId": "gfont-syne",
+      "fontFamily": "Syne",
+      "variants": [
+        {
+          "name": "400",
+          "fontVariantId": "regular",
+          "fontWeight": "400",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "500",
+          "fontVariantId": "500",
+          "fontWeight": "500",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "600",
+          "fontVariantId": "600",
+          "fontWeight": "600",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "700",
+          "fontVariantId": "700",
+          "fontWeight": "700",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "800",
+          "fontVariantId": "800",
+          "fontWeight": "800",
+          "fontStyle": "normal"
+        }
+      ]
+    },
+    {
+      "requested": "MuseoModerno",
+      "available": true,
+      "fontId": "gfont-museomoderno",
+      "fontFamily": "MuseoModerno",
+      "variants": [
+        {
+          "name": "100",
+          "fontVariantId": "100",
+          "fontWeight": "100",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "200",
+          "fontVariantId": "200",
+          "fontWeight": "200",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "300",
+          "fontVariantId": "300",
+          "fontWeight": "300",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "400",
+          "fontVariantId": "regular",
+          "fontWeight": "400",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "500",
+          "fontVariantId": "500",
+          "fontWeight": "500",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "600",
+          "fontVariantId": "600",
+          "fontWeight": "600",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "700",
+          "fontVariantId": "700",
+          "fontWeight": "700",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "800",
+          "fontVariantId": "800",
+          "fontWeight": "800",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "900",
+          "fontVariantId": "900",
+          "fontWeight": "900",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "100 Italic",
+          "fontVariantId": "100italic",
+          "fontWeight": "100",
+          "fontStyle": "italic"
+        },
+        {
+          "name": "200 Italic",
+          "fontVariantId": "200italic",
+          "fontWeight": "200",
+          "fontStyle": "italic"
+        },
+        {
+          "name": "300 Italic",
+          "fontVariantId": "300italic",
+          "fontWeight": "300",
+          "fontStyle": "italic"
+        },
+        {
+          "name": "400 Italic",
+          "fontVariantId": "italic",
+          "fontWeight": "400",
+          "fontStyle": "italic"
+        },
+        {
+          "name": "500 Italic",
+          "fontVariantId": "500italic",
+          "fontWeight": "500",
+          "fontStyle": "italic"
+        },
+        {
+          "name": "600 Italic",
+          "fontVariantId": "600italic",
+          "fontWeight": "600",
+          "fontStyle": "italic"
+        },
+        {
+          "name": "700 Italic",
+          "fontVariantId": "700italic",
+          "fontWeight": "700",
+          "fontStyle": "italic"
+        },
+        {
+          "name": "800 Italic",
+          "fontVariantId": "800italic",
+          "fontWeight": "800",
+          "fontStyle": "italic"
+        },
+        {
+          "name": "900 Italic",
+          "fontVariantId": "900italic",
+          "fontWeight": "900",
+          "fontStyle": "italic"
+        }
+      ]
+    },
+    {
+      "requested": "Outfit",
+      "available": true,
+      "fontId": "gfont-outfit",
+      "fontFamily": "Outfit",
+      "variants": [
+        {
+          "name": "100",
+          "fontVariantId": "100",
+          "fontWeight": "100",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "200",
+          "fontVariantId": "200",
+          "fontWeight": "200",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "300",
+          "fontVariantId": "300",
+          "fontWeight": "300",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "400",
+          "fontVariantId": "regular",
+          "fontWeight": "400",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "500",
+          "fontVariantId": "500",
+          "fontWeight": "500",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "600",
+          "fontVariantId": "600",
+          "fontWeight": "600",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "700",
+          "fontVariantId": "700",
+          "fontWeight": "700",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "800",
+          "fontVariantId": "800",
+          "fontWeight": "800",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "900",
+          "fontVariantId": "900",
+          "fontWeight": "900",
+          "fontStyle": "normal"
+        }
+      ]
+    },
+    {
+      "requested": "Unbounded",
+      "available": true,
+      "fontId": "gfont-unbounded",
+      "fontFamily": "Unbounded",
+      "variants": [
+        {
+          "name": "200",
+          "fontVariantId": "200",
+          "fontWeight": "200",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "300",
+          "fontVariantId": "300",
+          "fontWeight": "300",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "400",
+          "fontVariantId": "regular",
+          "fontWeight": "400",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "500",
+          "fontVariantId": "500",
+          "fontWeight": "500",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "600",
+          "fontVariantId": "600",
+          "fontWeight": "600",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "700",
+          "fontVariantId": "700",
+          "fontWeight": "700",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "800",
+          "fontVariantId": "800",
+          "fontWeight": "800",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "900",
+          "fontVariantId": "900",
+          "fontWeight": "900",
+          "fontStyle": "normal"
+        }
+      ]
+    },
+    {
+      "requested": "Anybody",
+      "available": true,
+      "fontId": "gfont-anybody",
+      "fontFamily": "Anybody",
+      "variants": [
+        {
+          "name": "100",
+          "fontVariantId": "100",
+          "fontWeight": "100",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "200",
+          "fontVariantId": "200",
+          "fontWeight": "200",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "300",
+          "fontVariantId": "300",
+          "fontWeight": "300",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "400",
+          "fontVariantId": "regular",
+          "fontWeight": "400",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "500",
+          "fontVariantId": "500",
+          "fontWeight": "500",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "600",
+          "fontVariantId": "600",
+          "fontWeight": "600",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "700",
+          "fontVariantId": "700",
+          "fontWeight": "700",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "800",
+          "fontVariantId": "800",
+          "fontWeight": "800",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "900",
+          "fontVariantId": "900",
+          "fontWeight": "900",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "100 Italic",
+          "fontVariantId": "100italic",
+          "fontWeight": "100",
+          "fontStyle": "italic"
+        },
+        {
+          "name": "200 Italic",
+          "fontVariantId": "200italic",
+          "fontWeight": "200",
+          "fontStyle": "italic"
+        },
+        {
+          "name": "300 Italic",
+          "fontVariantId": "300italic",
+          "fontWeight": "300",
+          "fontStyle": "italic"
+        },
+        {
+          "name": "400 Italic",
+          "fontVariantId": "italic",
+          "fontWeight": "400",
+          "fontStyle": "italic"
+        },
+        {
+          "name": "500 Italic",
+          "fontVariantId": "500italic",
+          "fontWeight": "500",
+          "fontStyle": "italic"
+        },
+        {
+          "name": "600 Italic",
+          "fontVariantId": "600italic",
+          "fontWeight": "600",
+          "fontStyle": "italic"
+        },
+        {
+          "name": "700 Italic",
+          "fontVariantId": "700italic",
+          "fontWeight": "700",
+          "fontStyle": "italic"
+        },
+        {
+          "name": "800 Italic",
+          "fontVariantId": "800italic",
+          "fontWeight": "800",
+          "fontStyle": "italic"
+        },
+        {
+          "name": "900 Italic",
+          "fontVariantId": "900italic",
+          "fontWeight": "900",
+          "fontStyle": "italic"
+        }
+      ]
+    },
+    {
+      "requested": "Climate Crisis",
+      "available": true,
+      "fontId": "gfont-climate-crisis",
+      "fontFamily": "Climate Crisis",
+      "variants": [
+        {
+          "name": "400",
+          "fontVariantId": "regular",
+          "fontWeight": "400",
+          "fontStyle": "normal"
+        }
+      ]
+    },
+    {
+      "requested": "Dela Gothic One",
+      "available": true,
+      "fontId": "gfont-dela-gothic-one",
+      "fontFamily": "Dela Gothic One",
+      "variants": [
+        {
+          "name": "400",
+          "fontVariantId": "regular",
+          "fontWeight": "400",
+          "fontStyle": "normal"
+        }
+      ]
+    },
+    {
+      "requested": "Righteous",
+      "available": true,
+      "fontId": "gfont-righteous",
+      "fontFamily": "Righteous",
+      "variants": [
+        {
+          "name": "400",
+          "fontVariantId": "regular",
+          "fontWeight": "400",
+          "fontStyle": "normal"
+        }
+      ]
+    },
+    {
+      "requested": "Geologica",
+      "available": true,
+      "fontId": "gfont-geologica",
+      "fontFamily": "Geologica",
+      "variants": [
+        {
+          "name": "100",
+          "fontVariantId": "100",
+          "fontWeight": "100",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "200",
+          "fontVariantId": "200",
+          "fontWeight": "200",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "300",
+          "fontVariantId": "300",
+          "fontWeight": "300",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "400",
+          "fontVariantId": "regular",
+          "fontWeight": "400",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "500",
+          "fontVariantId": "500",
+          "fontWeight": "500",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "600",
+          "fontVariantId": "600",
+          "fontWeight": "600",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "700",
+          "fontVariantId": "700",
+          "fontWeight": "700",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "800",
+          "fontVariantId": "800",
+          "fontWeight": "800",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "900",
+          "fontVariantId": "900",
+          "fontWeight": "900",
+          "fontStyle": "normal"
+        }
+      ]
+    },
+    {
+      "requested": "Plus Jakarta Sans",
+      "available": true,
+      "fontId": "gfont-plus-jakarta-sans",
+      "fontFamily": "Plus Jakarta Sans",
+      "variants": [
+        {
+          "name": "200",
+          "fontVariantId": "200",
+          "fontWeight": "200",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "300",
+          "fontVariantId": "300",
+          "fontWeight": "300",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "400",
+          "fontVariantId": "regular",
+          "fontWeight": "400",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "500",
+          "fontVariantId": "500",
+          "fontWeight": "500",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "600",
+          "fontVariantId": "600",
+          "fontWeight": "600",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "700",
+          "fontVariantId": "700",
+          "fontWeight": "700",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "800",
+          "fontVariantId": "800",
+          "fontWeight": "800",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "200 Italic",
+          "fontVariantId": "200italic",
+          "fontWeight": "200",
+          "fontStyle": "italic"
+        },
+        {
+          "name": "300 Italic",
+          "fontVariantId": "300italic",
+          "fontWeight": "300",
+          "fontStyle": "italic"
+        },
+        {
+          "name": "400 Italic",
+          "fontVariantId": "italic",
+          "fontWeight": "400",
+          "fontStyle": "italic"
+        },
+        {
+          "name": "500 Italic",
+          "fontVariantId": "500italic",
+          "fontWeight": "500",
+          "fontStyle": "italic"
+        },
+        {
+          "name": "600 Italic",
+          "fontVariantId": "600italic",
+          "fontWeight": "600",
+          "fontStyle": "italic"
+        },
+        {
+          "name": "700 Italic",
+          "fontVariantId": "700italic",
+          "fontWeight": "700",
+          "fontStyle": "italic"
+        },
+        {
+          "name": "800 Italic",
+          "fontVariantId": "800italic",
+          "fontWeight": "800",
+          "fontStyle": "italic"
+        }
+      ]
+    },
+    {
+      "requested": "Space Grotesk",
+      "available": true,
+      "fontId": "gfont-space-grotesk",
+      "fontFamily": "Space Grotesk",
+      "variants": [
+        {
+          "name": "300",
+          "fontVariantId": "300",
+          "fontWeight": "300",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "400",
+          "fontVariantId": "regular",
+          "fontWeight": "400",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "500",
+          "fontVariantId": "500",
+          "fontWeight": "500",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "600",
+          "fontVariantId": "600",
+          "fontWeight": "600",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "700",
+          "fontVariantId": "700",
+          "fontWeight": "700",
+          "fontStyle": "normal"
+        }
+      ]
+    },
+    {
+      "requested": "Manrope",
+      "available": true,
+      "fontId": "gfont-manrope",
+      "fontFamily": "Manrope",
+      "variants": [
+        {
+          "name": "200",
+          "fontVariantId": "200",
+          "fontWeight": "200",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "300",
+          "fontVariantId": "300",
+          "fontWeight": "300",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "400",
+          "fontVariantId": "regular",
+          "fontWeight": "400",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "500",
+          "fontVariantId": "500",
+          "fontWeight": "500",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "600",
+          "fontVariantId": "600",
+          "fontWeight": "600",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "700",
+          "fontVariantId": "700",
+          "fontWeight": "700",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "800",
+          "fontVariantId": "800",
+          "fontWeight": "800",
+          "fontStyle": "normal"
+        }
+      ]
+    },
+    {
+      "requested": "DM Sans",
+      "available": true,
+      "fontId": "gfont-dm-sans",
+      "fontFamily": "DM Sans",
+      "variants": [
+        {
+          "name": "100",
+          "fontVariantId": "100",
+          "fontWeight": "100",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "200",
+          "fontVariantId": "200",
+          "fontWeight": "200",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "300",
+          "fontVariantId": "300",
+          "fontWeight": "300",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "400",
+          "fontVariantId": "regular",
+          "fontWeight": "400",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "500",
+          "fontVariantId": "500",
+          "fontWeight": "500",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "600",
+          "fontVariantId": "600",
+          "fontWeight": "600",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "700",
+          "fontVariantId": "700",
+          "fontWeight": "700",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "800",
+          "fontVariantId": "800",
+          "fontWeight": "800",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "900",
+          "fontVariantId": "900",
+          "fontWeight": "900",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "100 Italic",
+          "fontVariantId": "100italic",
+          "fontWeight": "100",
+          "fontStyle": "italic"
+        },
+        {
+          "name": "200 Italic",
+          "fontVariantId": "200italic",
+          "fontWeight": "200",
+          "fontStyle": "italic"
+        },
+        {
+          "name": "300 Italic",
+          "fontVariantId": "300italic",
+          "fontWeight": "300",
+          "fontStyle": "italic"
+        },
+        {
+          "name": "400 Italic",
+          "fontVariantId": "italic",
+          "fontWeight": "400",
+          "fontStyle": "italic"
+        },
+        {
+          "name": "500 Italic",
+          "fontVariantId": "500italic",
+          "fontWeight": "500",
+          "fontStyle": "italic"
+        },
+        {
+          "name": "600 Italic",
+          "fontVariantId": "600italic",
+          "fontWeight": "600",
+          "fontStyle": "italic"
+        },
+        {
+          "name": "700 Italic",
+          "fontVariantId": "700italic",
+          "fontWeight": "700",
+          "fontStyle": "italic"
+        },
+        {
+          "name": "800 Italic",
+          "fontVariantId": "800italic",
+          "fontWeight": "800",
+          "fontStyle": "italic"
+        },
+        {
+          "name": "900 Italic",
+          "fontVariantId": "900italic",
+          "fontWeight": "900",
+          "fontStyle": "italic"
+        }
+      ]
+    },
+    {
+      "requested": "Inter",
+      "available": true,
+      "fontId": "gfont-inter",
+      "fontFamily": "Inter",
+      "variants": [
+        {
+          "name": "100",
+          "fontVariantId": "100",
+          "fontWeight": "100",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "200",
+          "fontVariantId": "200",
+          "fontWeight": "200",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "300",
+          "fontVariantId": "300",
+          "fontWeight": "300",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "400",
+          "fontVariantId": "regular",
+          "fontWeight": "400",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "500",
+          "fontVariantId": "500",
+          "fontWeight": "500",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "600",
+          "fontVariantId": "600",
+          "fontWeight": "600",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "700",
+          "fontVariantId": "700",
+          "fontWeight": "700",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "800",
+          "fontVariantId": "800",
+          "fontWeight": "800",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "900",
+          "fontVariantId": "900",
+          "fontWeight": "900",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "100 Italic",
+          "fontVariantId": "100italic",
+          "fontWeight": "100",
+          "fontStyle": "italic"
+        },
+        {
+          "name": "200 Italic",
+          "fontVariantId": "200italic",
+          "fontWeight": "200",
+          "fontStyle": "italic"
+        },
+        {
+          "name": "300 Italic",
+          "fontVariantId": "300italic",
+          "fontWeight": "300",
+          "fontStyle": "italic"
+        },
+        {
+          "name": "400 Italic",
+          "fontVariantId": "italic",
+          "fontWeight": "400",
+          "fontStyle": "italic"
+        },
+        {
+          "name": "500 Italic",
+          "fontVariantId": "500italic",
+          "fontWeight": "500",
+          "fontStyle": "italic"
+        },
+        {
+          "name": "600 Italic",
+          "fontVariantId": "600italic",
+          "fontWeight": "600",
+          "fontStyle": "italic"
+        },
+        {
+          "name": "700 Italic",
+          "fontVariantId": "700italic",
+          "fontWeight": "700",
+          "fontStyle": "italic"
+        },
+        {
+          "name": "800 Italic",
+          "fontVariantId": "800italic",
+          "fontWeight": "800",
+          "fontStyle": "italic"
+        },
+        {
+          "name": "900 Italic",
+          "fontVariantId": "900italic",
+          "fontWeight": "900",
+          "fontStyle": "italic"
+        }
+      ]
+    },
+    {
+      "requested": "IBM Plex Mono",
+      "available": true,
+      "fontId": "gfont-ibm-plex-mono",
+      "fontFamily": "IBM Plex Mono",
+      "variants": [
+        {
+          "name": "100",
+          "fontVariantId": "100",
+          "fontWeight": "100",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "100 Italic",
+          "fontVariantId": "100italic",
+          "fontWeight": "100",
+          "fontStyle": "italic"
+        },
+        {
+          "name": "200",
+          "fontVariantId": "200",
+          "fontWeight": "200",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "200 Italic",
+          "fontVariantId": "200italic",
+          "fontWeight": "200",
+          "fontStyle": "italic"
+        },
+        {
+          "name": "300",
+          "fontVariantId": "300",
+          "fontWeight": "300",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "300 Italic",
+          "fontVariantId": "300italic",
+          "fontWeight": "300",
+          "fontStyle": "italic"
+        },
+        {
+          "name": "400",
+          "fontVariantId": "regular",
+          "fontWeight": "400",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "400 Italic",
+          "fontVariantId": "italic",
+          "fontWeight": "400",
+          "fontStyle": "italic"
+        },
+        {
+          "name": "500",
+          "fontVariantId": "500",
+          "fontWeight": "500",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "500 Italic",
+          "fontVariantId": "500italic",
+          "fontWeight": "500",
+          "fontStyle": "italic"
+        },
+        {
+          "name": "600",
+          "fontVariantId": "600",
+          "fontWeight": "600",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "600 Italic",
+          "fontVariantId": "600italic",
+          "fontWeight": "600",
+          "fontStyle": "italic"
+        },
+        {
+          "name": "700",
+          "fontVariantId": "700",
+          "fontWeight": "700",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "700 Italic",
+          "fontVariantId": "700italic",
+          "fontWeight": "700",
+          "fontStyle": "italic"
+        }
+      ]
+    },
+    {
+      "requested": "Space Mono",
+      "available": true,
+      "fontId": "gfont-space-mono",
+      "fontFamily": "Space Mono",
+      "variants": [
+        {
+          "name": "400",
+          "fontVariantId": "regular",
+          "fontWeight": "400",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "400 Italic",
+          "fontVariantId": "italic",
+          "fontWeight": "400",
+          "fontStyle": "italic"
+        },
+        {
+          "name": "700",
+          "fontVariantId": "700",
+          "fontWeight": "700",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "700 Italic",
+          "fontVariantId": "700italic",
+          "fontWeight": "700",
+          "fontStyle": "italic"
+        }
+      ]
+    },
+    {
+      "requested": "JetBrains Mono",
+      "available": true,
+      "fontId": "gfont-jetbrains-mono",
+      "fontFamily": "JetBrains Mono",
+      "variants": [
+        {
+          "name": "100",
+          "fontVariantId": "100",
+          "fontWeight": "100",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "200",
+          "fontVariantId": "200",
+          "fontWeight": "200",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "300",
+          "fontVariantId": "300",
+          "fontWeight": "300",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "400",
+          "fontVariantId": "regular",
+          "fontWeight": "400",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "500",
+          "fontVariantId": "500",
+          "fontWeight": "500",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "600",
+          "fontVariantId": "600",
+          "fontWeight": "600",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "700",
+          "fontVariantId": "700",
+          "fontWeight": "700",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "800",
+          "fontVariantId": "800",
+          "fontWeight": "800",
+          "fontStyle": "normal"
+        },
+        {
+          "name": "100 Italic",
+          "fontVariantId": "100italic",
+          "fontWeight": "100",
+          "fontStyle": "italic"
+        },
+        {
+          "name": "200 Italic",
+          "fontVariantId": "200italic",
+          "fontWeight": "200",
+          "fontStyle": "italic"
+        },
+        {
+          "name": "300 Italic",
+          "fontVariantId": "300italic",
+          "fontWeight": "300",
+          "fontStyle": "italic"
+        },
+        {
+          "name": "400 Italic",
+          "fontVariantId": "italic",
+          "fontWeight": "400",
+          "fontStyle": "italic"
+        },
+        {
+          "name": "500 Italic",
+          "fontVariantId": "500italic",
+          "fontWeight": "500",
+          "fontStyle": "italic"
+        },
+        {
+          "name": "600 Italic",
+          "fontVariantId": "600italic",
+          "fontWeight": "600",
+          "fontStyle": "italic"
+        },
+        {
+          "name": "700 Italic",
+          "fontVariantId": "700italic",
+          "fontWeight": "700",
+          "fontStyle": "italic"
+        },
+        {
+          "name": "800 Italic",
+          "fontVariantId": "800italic",
+          "fontWeight": "800",
+          "fontStyle": "italic"
+        }
+      ]
+    }
+  ],
+  "source": "Penpot Plugin API penpot.fonts.all",
+  "widthAxes": "not exposed by Font API; not assumed"
+}

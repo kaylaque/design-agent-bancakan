@@ -18,8 +18,8 @@ for entry in manifest["glyphs"]:
     for old in ids:
         suffix = old
         for separator in ("__", "_"):
-            if old.startswith(old_slug + separator):
-                suffix = old[len(old_slug + separator):]
+            if old.startswith(slug + separator):
+                suffix = old[len(slug + separator):]
                 break
         new = f"{slug}_{suffix}"
         source = source.replace(f'id="{old}"', f'id="{new}"')

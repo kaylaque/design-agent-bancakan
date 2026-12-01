@@ -1,0 +1,42 @@
+{
+  "assetId": "poster-waveguide",
+  "revision": "rev01",
+  "stage": "gray",
+  "generatorScript": "scripts/gen/blender_ribbons.py",
+  "generatorVersion": "swept-mesh-v2",
+  "deterministic": true,
+  "geometry": {
+    "construction": "broad open S-waveguide with gently curved centerline",
+    "widthProfile": [
+      0.9,
+      1.02,
+      0.9
+    ],
+    "endCaps": "rounded"
+  },
+  "widths": [
+    [
+      0.9,
+      1.02,
+      0.9
+    ]
+  ],
+  "thickness": "0.30 * width",
+  "crossSection": "rounded elliptical sweep",
+  "rotationMinimizingFrames": true,
+  "closedLoopFrameCorrection": true,
+  "closedLoopTwist": "sinusoidal periodic offset",
+  "arcLengthUV": "RibbonUV.u with explicit wrap at closed seam",
+  "materialPreset": null,
+  "resolution": 360,
+  "cameraLocation": [
+    0.0,
+    0.0,
+    12.0
+  ],
+  "cameraAimedAt": [
+    0.0,
+    0.0,
+    0.0
+  ]
+}

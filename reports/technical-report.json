@@ -1,5 +1,5 @@
 {
-  "ok": false,
+  "ok": true,
   "checks": [
     {
       "check": "unique-ids",
@@ -18,13 +18,13 @@
     },
     {
       "check": "determinism",
-      "ok": false,
-      "detail": "differs: infinity-loop-01, infinity-loop-02, infinity-loop-03, ring-resonator-01, ring-resonator-02"
+      "ok": true,
+      "detail": "seed reproduces all glyphs byte-identically"
     },
     {
       "check": "token-refs",
       "ok": true,
-      "detail": "12 primitives resolve"
+      "detail": "13 primitives resolve"
     },
     {
       "check": "event-facts",

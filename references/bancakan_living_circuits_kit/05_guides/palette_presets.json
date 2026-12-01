@@ -1,0 +1,50 @@
+{
+  "status": "proposed_unapproved",
+  "theme": "Software is now everyone business",
+  "base": {
+    "cream": "#FCF4E9",
+    "forest": "#064C39",
+    "dark_purple": "#24144E"
+  },
+  "gradient_families": {
+    "core_silicon": [
+      "#F1F205",
+      "#CAF417",
+      "#60E454",
+      "#02BBA1",
+      "#0194CB"
+    ],
+    "photonic_rainbow": [
+      "#009D67",
+      "#CBF94E",
+      "#FF926D",
+      "#F49ACB",
+      "#7443FA",
+      "#307CF4"
+    ],
+    "coral_pulse": [
+      "#FFD77A",
+      "#FF785F",
+      "#F49ACB",
+      "#A579F4"
+    ],
+    "cool_spectrum": [
+      "#CBF94E",
+      "#00BBA1",
+      "#4EBDEB",
+      "#7443FA"
+    ],
+    "botanical_circuit": [
+      "#064C39",
+      "#009D67",
+      "#65D7A4",
+      "#CBF94E"
+    ]
+  },
+  "materials": [
+    "M01 optical satin acrylic",
+    "M02 soft translucent silicone",
+    "M03 dichroic glass",
+    "M04 matte polymer"
+  ]
+}

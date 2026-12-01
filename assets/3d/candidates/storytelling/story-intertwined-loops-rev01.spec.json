@@ -1,0 +1,291 @@
+{
+  "assetId": "story-intertwined-loops",
+  "revision": "rev01",
+  "stage": "gray",
+  "generatorScript": "scripts/gen/blender_ribbons.py",
+  "generatorVersion": "swept-mesh-v2",
+  "deterministic": true,
+  "geometry": {
+    "construction": "two authored open cubic Bezier paths",
+    "paths": [
+      {
+        "bezierSegments": [
+          [
+            [
+              -4.3,
+              -0.2,
+              0.5
+            ],
+            [
+              -3.7,
+              2.2,
+              0.5
+            ],
+            [
+              -0.5,
+              2.9,
+              0.5
+            ],
+            [
+              0.9,
+              1.4,
+              0.5
+            ]
+          ],
+          [
+            [
+              0.9,
+              1.4,
+              0.5
+            ],
+            [
+              2.5,
+              -0.3,
+              0.5
+            ],
+            [
+              0.2,
+              -1.8,
+              0.5
+            ],
+            [
+              -1.3,
+              -0.5,
+              0.5
+            ]
+          ],
+          [
+            [
+              -1.3,
+              -0.5,
+              0.5
+            ],
+            [
+              -2.4,
+              0.7,
+              0.2
+            ],
+            [
+              0.7,
+              1.1,
+              -0.5
+            ],
+            [
+              2.0,
+              -0.1,
+              -0.5
+            ]
+          ],
+          [
+            [
+              2.0,
+              -0.1,
+              -0.5
+            ],
+            [
+              3.0,
+              -1.2,
+              -0.5
+            ],
+            [
+              3.9,
+              -1.6,
+              -0.5
+            ],
+            [
+              4.5,
+              -1.3,
+              -0.5
+            ]
+          ]
+        ],
+        "widthProfile": [
+          0.72,
+          0.9,
+          0.78,
+          0.96,
+          0.72
+        ],
+        "thicknessProfile": [
+          0.12,
+          0.15,
+          0.13,
+          0.16,
+          0.12
+        ],
+        "twistProfile": [
+          0.0,
+          0.15,
+          0.0,
+          -0.12,
+          0.0
+        ]
+      },
+      {
+        "bezierSegments": [
+          [
+            [
+              -2.5,
+              -2.5,
+              -1.5
+            ],
+            [
+              -3.4,
+              -0.8,
+              -1.5
+            ],
+            [
+              -2.5,
+              1.7,
+              -1.5
+            ],
+            [
+              -0.8,
+              1.4,
+              -1.5
+            ]
+          ],
+          [
+            [
+              -0.8,
+              1.4,
+              -1.5
+            ],
+            [
+              1.0,
+              1.2,
+              -1.5
+            ],
+            [
+              1.3,
+              -1.4,
+              -1.5
+            ],
+            [
+              2.8,
+              -1.7,
+              -1.5
+            ]
+          ],
+          [
+            [
+              2.8,
+              -1.7,
+              -1.5
+            ],
+            [
+              4.2,
+              -2.0,
+              -1.5
+            ],
+            [
+              4.0,
+              1.2,
+              -1.5
+            ],
+            [
+              2.4,
+              2.1,
+              -1.5
+            ]
+          ],
+          [
+            [
+              2.4,
+              2.1,
+              -1.5
+            ],
+            [
+              1.4,
+              2.7,
+              -1.5
+            ],
+            [
+              0.0,
+              2.3,
+              -1.5
+            ],
+            [
+              -0.5,
+              2.7,
+              -1.5
+            ]
+          ]
+        ],
+        "widthProfile": [
+          0.68,
+          0.82,
+          0.9,
+          0.76,
+          0.68
+        ],
+        "thicknessProfile": [
+          0.11333333333333334,
+          0.13666666666666666,
+          0.15,
+          0.12666666666666668,
+          0.11333333333333334
+        ],
+        "twistProfile": [
+          0.0,
+          -0.1,
+          0.12,
+          0.05,
+          0.0
+        ]
+      }
+    ],
+    "crossingDepths": {
+      "firstPathRange": [
+        -0.5,
+        0.5
+      ],
+      "secondPath": -1.5
+    },
+    "layerPasses": [
+      "background",
+      "foreground"
+    ]
+  },
+  "widths": [
+    [
+      0.72,
+      0.9,
+      0.78,
+      0.96,
+      0.72
+    ],
+    [
+      0.68,
+      0.82,
+      0.9,
+      0.76,
+      0.68
+    ]
+  ],
+  "thickness": "width / 6",
+  "crossSection": "rounded elliptical sweep",
+  "rotationMinimizingFrames": true,
+  "closedLoopFrameCorrection": true,
+  "closedLoopTwist": "sinusoidal periodic offset",
+  "arcLengthUV": "RibbonUV.u with explicit wrap at closed seam",
+  "materialPreset": null,
+  "resolution": 512,
+  "dimensions": [
+    512,
+    512
+  ],
+  "layerPass": "combined",
+  "cameraLocation": [
+    0.10235309600830078,
+    0.10057127475738525,
+    12.0
+  ],
+  "cameraAimedAt": [
+    0.10235309600830078,
+    0.10057127475738525,
+    0.0
+  ],
+  "orthographicScale": 10.650405883789062,
+  "colorManagement": "AgX"
+}

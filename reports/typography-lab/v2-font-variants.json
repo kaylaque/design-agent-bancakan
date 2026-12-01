@@ -1,0 +1,102 @@
+{
+  "source": "Penpot native text shape readback",
+  "board": "V2 / Native bold variant proof",
+  "variants": [
+    {
+      "requested": "variant / MuseoModerno / 700",
+      "fontFamily": "MuseoModerno",
+      "fontId": "gfont-museomoderno",
+      "fontWeight": "700",
+      "fontVariantId": "700",
+      "fontStyle": "normal"
+    },
+    {
+      "requested": "variant / MuseoModerno / 800",
+      "fontFamily": "MuseoModerno",
+      "fontId": "gfont-museomoderno",
+      "fontWeight": "800",
+      "fontVariantId": "800",
+      "fontStyle": "normal"
+    },
+    {
+      "requested": "variant / MuseoModerno / 900",
+      "fontFamily": "MuseoModerno",
+      "fontId": "gfont-museomoderno",
+      "fontWeight": "900",
+      "fontVariantId": "900",
+      "fontStyle": "normal"
+    },
+    {
+      "requested": "variant / Dela Gothic One / regular",
+      "fontFamily": "Dela Gothic One",
+      "fontId": "gfont-dela-gothic-one",
+      "fontWeight": "400",
+      "fontVariantId": "regular",
+      "fontStyle": "normal"
+    },
+    {
+      "requested": "variant / Syne / 700",
+      "fontFamily": "Syne",
+      "fontId": "gfont-syne",
+      "fontWeight": "700",
+      "fontVariantId": "700",
+      "fontStyle": "normal"
+    },
+    {
+      "requested": "variant / Syne / 800",
+      "fontFamily": "Syne",
+      "fontId": "gfont-syne",
+      "fontWeight": "800",
+      "fontVariantId": "800",
+      "fontStyle": "normal"
+    },
+    {
+      "requested": "variant / Righteous / regular",
+      "fontFamily": "Righteous",
+      "fontId": "gfont-righteous",
+      "fontWeight": "400",
+      "fontVariantId": "regular",
+      "fontStyle": "normal"
+    },
+    {
+      "requested": "variant / Unbounded / 700",
+      "fontFamily": "Unbounded",
+      "fontId": "gfont-unbounded",
+      "fontWeight": "700",
+      "fontVariantId": "700",
+      "fontStyle": "normal"
+    },
+    {
+      "requested": "variant / Unbounded / 800",
+      "fontFamily": "Unbounded",
+      "fontId": "gfont-unbounded",
+      "fontWeight": "800",
+      "fontVariantId": "800",
+      "fontStyle": "normal"
+    },
+    {
+      "requested": "variant / Unbounded / 900",
+      "fontFamily": "Unbounded",
+      "fontId": "gfont-unbounded",
+      "fontWeight": "900",
+      "fontVariantId": "900",
+      "fontStyle": "normal"
+    },
+    {
+      "requested": "variant / Bricolage Grotesque / 700",
+      "fontFamily": "Bricolage Grotesque",
+      "fontId": "gfont-bricolage-grotesque",
+      "fontWeight": "700",
+      "fontVariantId": "700",
+      "fontStyle": "normal"
+    },
+    {
+      "requested": "variant / Bricolage Grotesque / 800",
+      "fontFamily": "Bricolage Grotesque",
+      "fontId": "gfont-bricolage-grotesque",
+      "fontWeight": "800",
+      "fontVariantId": "800",
+      "fontStyle": "normal"
+    }
+  ]
+}

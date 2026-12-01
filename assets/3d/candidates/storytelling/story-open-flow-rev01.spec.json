@@ -1,0 +1,159 @@
+{
+  "assetId": "story-open-flow",
+  "revision": "rev01",
+  "stage": "gray",
+  "generatorScript": "scripts/gen/blender_ribbons.py",
+  "generatorVersion": "swept-mesh-v2",
+  "deterministic": true,
+  "geometry": {
+    "construction": "independent open cubic Bezier ribbon",
+    "paths": [
+      {
+        "bezierSegments": [
+          [
+            [
+              -4.8,
+              -1.8,
+              0
+            ],
+            [
+              -4.6,
+              0.2,
+              0
+            ],
+            [
+              -3.3,
+              2.5,
+              0
+            ],
+            [
+              -0.8,
+              2.6,
+              0
+            ]
+          ],
+          [
+            [
+              -0.8,
+              2.6,
+              0
+            ],
+            [
+              1.5,
+              2.8,
+              0
+            ],
+            [
+              3.4,
+              1.6,
+              0
+            ],
+            [
+              3.2,
+              -0.2,
+              0
+            ]
+          ],
+          [
+            [
+              3.2,
+              -0.2,
+              0
+            ],
+            [
+              3.1,
+              -1.8,
+              0
+            ],
+            [
+              1.3,
+              -2.3,
+              0
+            ],
+            [
+              -0.5,
+              -1.8,
+              0
+            ]
+          ],
+          [
+            [
+              -0.5,
+              -1.8,
+              0
+            ],
+            [
+              -1.3,
+              -2.1,
+              0
+            ],
+            [
+              -1.7,
+              -2.9,
+              0
+            ],
+            [
+              -2.4,
+              -3.3,
+              0
+            ]
+          ]
+        ],
+        "widthProfile": [
+          0.82,
+          1.02,
+          0.92,
+          0.78
+        ],
+        "thicknessProfile": [
+          0.13666666666666666,
+          0.17,
+          0.15333333333333335,
+          0.13
+        ],
+        "twistProfile": [
+          0.0,
+          0.1,
+          -0.08,
+          0.0
+        ]
+      }
+    ],
+    "layerPasses": [
+      "combined"
+    ]
+  },
+  "widths": [
+    [
+      0.82,
+      1.02,
+      0.92,
+      0.78
+    ]
+  ],
+  "thickness": "width / 6",
+  "crossSection": "rounded elliptical sweep",
+  "rotationMinimizingFrames": true,
+  "closedLoopFrameCorrection": true,
+  "closedLoopTwist": "sinusoidal periodic offset",
+  "arcLengthUV": "RibbonUV.u with explicit wrap at closed seam",
+  "materialPreset": null,
+  "resolution": 512,
+  "dimensions": [
+    512,
+    512
+  ],
+  "layerPass": "combined",
+  "cameraLocation": [
+    -0.7632503509521484,
+    -0.28203415870666504,
+    12.0
+  ],
+  "cameraAimedAt": [
+    -0.7632503509521484,
+    -0.28203415870666504,
+    0.0
+  ],
+  "orthographicScale": 9.955374717712402,
+  "colorManagement": "AgX"
+}

@@ -1,0 +1,43 @@
+{
+  "assetId": "open-loop-r02-smooth",
+  "revision": "rev01",
+  "stage": "gray",
+  "generatorScript": "scripts/gen/blender_ribbons.py",
+  "generatorVersion": "swept-mesh-v2",
+  "deterministic": true,
+  "geometry": {
+    "construction": "Catmull-Rom open-loop-r02 centerline with triangular smoothing",
+    "smoothingRadiusSamples": 32,
+    "width": 0.68,
+    "crossing": "over-under",
+    "endCaps": "rounded"
+  },
+  "widths": [
+    0.68
+  ],
+  "thickness": "0.30 * width",
+  "crossSection": "rounded elliptical sweep",
+  "rotationMinimizingFrames": true,
+  "closedLoopFrameCorrection": true,
+  "closedLoopTwist": "sinusoidal periodic offset",
+  "arcLengthUV": "RibbonUV.u with explicit wrap at closed seam",
+  "materialPreset": null,
+  "resolution": 512,
+  "dimensions": [
+    512,
+    512
+  ],
+  "layerPass": "combined",
+  "cameraLocation": [
+    0.0,
+    -7.0,
+    10.0
+  ],
+  "cameraAimedAt": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "orthographicScale": 7.800000190734863,
+  "colorManagement": "AgX"
+}

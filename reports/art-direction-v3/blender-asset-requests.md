@@ -1,0 +1,12 @@
+# V3 selected compositions — optical asset requests
+
+The selected thumbnails are 1.1, 2.2, 3.1 and 4.3. The current flat strokes are **schematic placeholders**, not approved optical assets. The existing smooth R02 satin loop is a 512 × 512 contained form and does not supply all four required paths. Preserve existing geometry and source scenes; create new versioned specs, `.blend` files and transparent PNGs. Preview gray geometry first, then satin and dichroic at the same camera/light settings; obtain human approval before production rendering.
+
+| Direction | Required geometry | Composition and protected zones | Acceptance check |
+| --- | --- | --- | --- |
+| 1.1 Living Network crossing | Two broad independent open-ended S-waveguides; one background path and one foreground path with clearly separated local depth | Enter left and exit right around a human cutout; foreground may cross the lower torso, never face, theme or metadata | Centerline continuity and smooth curvature; transparent edges; two separately compositable RGBA layers; maintain visible face |
+| 2.2 Software Playground branch | Broad optical splitter with three organic, rounded branches and smooth Y-junction; no node dots baked into the hero | Flow from upper branches toward a central/lower connector while leaving theme and facts in protected zones | Smooth watertight junction, no pinching or visible seams, separate masks if branch layering is required |
+| 3.1 Photonic Future monument | One monumental open-ended asymmetric loop/corner sweep, broad visible face, loop interior deliberately open | Cropped at right and lower edges; leave an unobstructed left type area and bottom metadata band | Curvature continuous through crossing; edge-to-edge crop at target placement; no visible hard end caps inside canvas |
+| 4.3 Everybody in Motion channel | Two long complementary open bands with low curvature and differing depths, capable of flowing between theme lines | Frame the type as a channel; do not cross actual glyphs, logo clear space or metadata | Readable text in actual composite, gradual width/twist, smooth tangents and alpha edges |
+
+Reference PNGs in the kit are geometry/composition studies only; do not present them as final production assets. Optical material comparisons must be inspected in the actual poster background and at 360 × 450 feed size. Portraits in the network concept are internal dummy images and must be replaced for publication.

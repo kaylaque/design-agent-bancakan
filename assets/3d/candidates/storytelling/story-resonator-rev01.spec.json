@@ -1,0 +1,44 @@
+{
+  "assetId": "story-resonator",
+  "revision": "rev01",
+  "stage": "gray",
+  "generatorScript": "scripts/gen/blender_ribbons.py",
+  "generatorVersion": "swept-mesh-v2",
+  "deterministic": true,
+  "geometry": {
+    "construction": "broad resonator",
+    "basedOn": "resonator",
+    "width": 1.5,
+    "layerPasses": [
+      "combined"
+    ]
+  },
+  "widths": [
+    1.5
+  ],
+  "thickness": "width / 6",
+  "crossSection": "rounded elliptical sweep",
+  "rotationMinimizingFrames": true,
+  "closedLoopFrameCorrection": true,
+  "closedLoopTwist": "sinusoidal periodic offset",
+  "arcLengthUV": "RibbonUV.u with explicit wrap at closed seam",
+  "materialPreset": null,
+  "resolution": 512,
+  "dimensions": [
+    512,
+    512
+  ],
+  "layerPass": "combined",
+  "cameraLocation": [
+    0.0,
+    0.0,
+    12.0
+  ],
+  "cameraAimedAt": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "orthographicScale": 5.711999893188477,
+  "colorManagement": "AgX"
+}

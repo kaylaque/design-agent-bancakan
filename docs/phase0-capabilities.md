@@ -28,8 +28,12 @@ URL). The URL field in `Plugins → Load from URL` is the *local-mode* loader (`
 | `execute_code` | JS in plugin context; `penpot`, `penpotUtils`, `storage`; returns arbitrary JSON |
 | `export_shape` | reached `penpot.app/api/export`; on an empty page it 500s (`locator.waitFor` timeout on a 0.01×0.01 render) — a content error, not a config error |
 
-**Absent in remote mode:** `import_image`. No filesystem access. Fallback: `penpot.uploadMediaUrl`
-(HTTP URLs — verified reachable for the JogjaDevs raw.githubusercontent assets and 20 avatar URLs).
+**Remote mode:** the dedicated `import_image` MCP tool is absent, and the plugin cannot directly
+read the local filesystem. `penpot.uploadMediaUrl` accepts reachable HTTP URLs. Local PNG bytes can
+also be sent to `execute_code` in chunks and uploaded via the documented
+`penpot.uploadMediaData(name, Uint8Array, mimeType)` API: a 128,331-byte PNG was uploaded and its
+512 × 512 metadata read back. A single request containing its full base64 data returned HTTP 413;
+chunking through session storage avoided the request-size limit.
 
 ## Plugin API capabilities verified
 

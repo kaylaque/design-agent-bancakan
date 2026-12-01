@@ -34,6 +34,12 @@ def test_stop_colors_must_be_in_brand_palette():
         return
     raise AssertionError("off-palette gradient color was accepted")
 
+def test_regeneration_preserves_committed_glyphs(tmp_path):
+    manifest = mod.build(tmp_path, 2026)
+    for glyph in manifest["glyphs"]:
+        assert (tmp_path / f'{glyph["id"]}.svg').read_bytes() == (ROOT / glyph["file"]).read_bytes()
+
+
 
 if __name__ == "__main__":
     test_gradient_ids_are_glyph_namespaced()

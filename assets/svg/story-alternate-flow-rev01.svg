@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 675">
+  <title>Story alternate flow revision 01 — schematic internal study</title>
+  <path id="background-path" d="M -60 365 C -20 280 -50 155 20 160 C 75 165 10 345 130 420 C 260 500 390 455 600 400" fill="none" stroke="#009D67" stroke-width="28"/>
+  <path id="crossing-path" d="M 590 180 C 480 90 435 160 460 260 C 480 360 390 410 300 410 C 200 410 140 470 -30 490" fill="none" stroke="#F36B55" stroke-width="24"/>
+  <path id="foreground-path" d="M 270 506 C 340 486 408 520 550 490" fill="none" stroke="#009D67" stroke-width="20"/>
+</svg>

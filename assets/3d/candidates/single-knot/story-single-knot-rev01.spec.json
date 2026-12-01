@@ -1,0 +1,159 @@
+{
+  "assetId": "story-single-knot",
+  "revision": "rev01",
+  "stage": "gray",
+  "generatorScript": "scripts/gen/blender_ribbons.py",
+  "generatorVersion": "swept-mesh-v2",
+  "deterministic": true,
+  "geometry": {
+    "construction": "independent open cubic Bezier ribbon",
+    "paths": [
+      {
+        "bezierSegments": [
+          [
+            [
+              -4.2,
+              -1.0,
+              0.8
+            ],
+            [
+              -2.8,
+              -1.0,
+              0.8
+            ],
+            [
+              -1.2,
+              -0.6,
+              0.8
+            ],
+            [
+              0.0,
+              0.0,
+              0.8
+            ]
+          ],
+          [
+            [
+              0.0,
+              0.0,
+              0.8
+            ],
+            [
+              1.2,
+              0.6,
+              0.8
+            ],
+            [
+              1.8,
+              2.6,
+              0.4
+            ],
+            [
+              0.1,
+              2.5,
+              0.0
+            ]
+          ],
+          [
+            [
+              0.1,
+              2.5,
+              0.0
+            ],
+            [
+              -1.8,
+              2.4,
+              -0.4
+            ],
+            [
+              -1.6,
+              0.8,
+              -0.8
+            ],
+            [
+              0.0,
+              0.0,
+              -0.8
+            ]
+          ],
+          [
+            [
+              0.0,
+              0.0,
+              -0.8
+            ],
+            [
+              1.0,
+              -0.6,
+              -0.8
+            ],
+            [
+              2.8,
+              -1.1,
+              -0.8
+            ],
+            [
+              4.2,
+              -0.8,
+              -0.8
+            ]
+          ]
+        ],
+        "widthProfile": [
+          0.78,
+          0.95,
+          0.88,
+          0.78
+        ],
+        "thicknessProfile": [
+          0.13,
+          0.15833333333333333,
+          0.14666666666666667,
+          0.13
+        ],
+        "twistProfile": [
+          0.0,
+          0.12,
+          -0.12,
+          0.0
+        ]
+      }
+    ],
+    "layerPasses": [
+      "combined"
+    ]
+  },
+  "widths": [
+    [
+      0.78,
+      0.95,
+      0.88,
+      0.78
+    ]
+  ],
+  "thickness": "width / 6",
+  "crossSection": "rounded elliptical sweep",
+  "rotationMinimizingFrames": true,
+  "closedLoopFrameCorrection": true,
+  "closedLoopTwist": "sinusoidal periodic offset",
+  "arcLengthUV": "RibbonUV.u with explicit wrap at closed seam",
+  "materialPreset": null,
+  "resolution": 512,
+  "dimensions": [
+    512,
+    512
+  ],
+  "layerPass": "combined",
+  "cameraLocation": [
+    -0.0008177757263183594,
+    0.7858741283416748,
+    12.0
+  ],
+  "cameraAimedAt": [
+    -0.0008177757263183594,
+    0.7858741283416748,
+    0.0
+  ],
+  "orthographicScale": 10.279216766357422,
+  "colorManagement": "AgX"
+}

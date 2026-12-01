@@ -1,0 +1,57 @@
+{
+  "assetId": "story-network-branch",
+  "revision": "rev01",
+  "stage": "gray",
+  "generatorScript": "scripts/gen/blender_ribbons.py",
+  "generatorVersion": "swept-mesh-v2",
+  "deterministic": true,
+  "geometry": {
+    "construction": "three swept cubic Bezier arms, remeshed junction",
+    "nominalWidth": 0.72,
+    "layerPasses": [
+      "combined"
+    ]
+  },
+  "widths": [
+    [
+      0.72,
+      0.86,
+      0.72
+    ],
+    [
+      0.72,
+      0.86,
+      0.72
+    ],
+    [
+      0.72,
+      0.86,
+      0.72
+    ]
+  ],
+  "thickness": "width / 6",
+  "crossSection": "rounded elliptical sweep",
+  "rotationMinimizingFrames": true,
+  "closedLoopFrameCorrection": true,
+  "closedLoopTwist": "sinusoidal periodic offset",
+  "arcLengthUV": "RibbonUV.u with explicit wrap at closed seam",
+  "materialPreset": null,
+  "resolution": 512,
+  "dimensions": [
+    512,
+    512
+  ],
+  "layerPass": "combined",
+  "cameraLocation": [
+    0.10003304481506348,
+    -0.4262492060661316,
+    12.0
+  ],
+  "cameraAimedAt": [
+    0.10003304481506348,
+    -0.4262492060661316,
+    0.0
+  ],
+  "orthographicScale": 9.303350448608398,
+  "colorManagement": "AgX"
+}

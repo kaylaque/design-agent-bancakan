@@ -3,7 +3,7 @@
   "meta": {
     "updated": "2026-11-29",
     "grid_unit": 4,
-    "status": "proposal; the brief fixes only 'underlying modular grid', 'hero may break it', 'protected zones for event information', and ribbon/portrait layering"
+    "status": "Storytelling recovery composition override approved for campaign exploration; other proposals remain proposals."
   },
   "formats": {
     "square": { "w": 1080, "h": 1080, "columns": 12, "margin": 72, "gutter": 24, "baseline": 8 },
@@ -20,14 +20,14 @@
     "rule": "Graphics may overlap hero-graphic, title backdrop and speaker-block. Never event-info or credits."
   },
   "composition_rules": [
-    { "id": "grid-holds-type", "value": "Type and event information snap to the column grid; only the hero graphic may break it.", "source": "supplied" },
+    { "id": "grid-holds-type", "value": "Type and event information follow the column grid; the connected hero assembly and secondary photonic glyphs may break it deliberately.", "source": "approved campaign exploration override" },
     { "id": "info-clear", "value": "Event information sits in a graphic-free band with at least 32px of clear space on all sides.", "source": "proposal" },
     { "id": "ribbon-sandwich", "value": "At least one ribbon passes in front of the portrait and at least one behind, or the layer stack violates the brief.", "source": "supplied" },
     { "id": "face-clear", "value": "No graphic, ribbon or text may intersect the eye line or mouth region of a portrait.", "source": "supplied" },
-    { "id": "density-cap", "value": "At most one hero graphic, three type sizes, one saturated accent family and two secondary accents per surface.", "source": "proposal" },
+    { "id": "density-cap", "value": "One connected hero assembly and up to three secondary photonic glyphs; up to four type sizes. Concentrate saturated material color in those objects rather than arbitrary backgrounds.", "source": "approved campaign exploration override" },
     { "id": "hero-bleed", "value": "The hero graphic bleeds off at least one edge; a fully contained hero reads as an illustration, not a living circuit.", "source": "proposal" },
-    { "id": "accent-scarcity", "value": "The saturated accent occupies no more than 15 percent of the surface area.", "source": "proposal" },
     { "id": "text-live", "value": "All copy remains native Penpot text; never flattened or outlined.", "source": "supplied" }
+    ,{ "id": "optical-raster", "value": "Raster renders are permitted only for optical 3D effects; retain editable source geometry and native campaign text.", "source": "approved campaign exploration override" }
   ],
   "safe_area": {
     "print_bleed_mm": 3,

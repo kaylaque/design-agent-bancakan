@@ -1,7 +1,7 @@
 ---
 version: alpha
 name: bancakan-2026-living-circuits
-description: "Event brand spec for Bancakan 2026 — Living Circuits, organised by JogjaDevs at Universitas Teknologi Yogyakarta on 19 December 2026. Palette is sampled from the supplied event mark, not from tokens: a single continuous spectrum from {colors.brand-yellow} through lime and green to {colors.brand-blue}, wrapped in two translucent ribbon sweeps over a {colors.ink} silhouette of the Tugu Yogyakarta monument — so the brand's gradient is literal light through a photonic element, never decoration. No typography, spacing or component values exist yet; the Penpot file is empty. Hierarchy comes from oversized editorial display type on a modular grid that one hero graphic may break; depth comes from ribbons layered in front of and behind portraits, never from shadow; every surface must stay editable text and vector shape."
+description: "Bancakan 2026 Living Circuits campaign exploration. Machine-readable tokens, typography and layout rules are authoritative. The official event mark is unchanged; optical materials and campaign colors are distinct from its spectrum."
 colors:
   brand-yellow: "#F1F205"
   brand-lime: "#CAF417"
@@ -36,7 +36,7 @@ Bancakan 2026 carries the theme *"Software is now everyone business"* and the co
 
 The supplied event mark already states the system's central mechanic: a droplet-shaped field carrying a continuous yellow→lime→green→teal→blue gradient, crossed by two translucent ribbon sweeps, with the Tugu Yogyakarta monument held in black at the centre. Everything on a poster is a variation on that one move — colour as transported light, a human landmark as the anchor, geometry as the carrier.
 
-The system is editorial before it is decorative. Oversized display typography establishes reading order, an underlying modular grid holds the composition, and event information occupies protected zones that no graphic may enter. One hero graphic per surface may break the grid; nothing else may.
+Oversized typography establishes the reading order on a modular grid. Event information occupies a protected zone. One connected hero assembly and up to three secondary photonic glyphs may deliberately break the grid.
 
 Density is a controlled variable, not a height. Colour is plentiful, but the number of simultaneous shapes, ribbons and type weights is budgeted per surface so the poster reads as festive rather than busy.
 
@@ -45,23 +45,21 @@ Depth is relational. Translucent ribbons pass behind and in front of portraits, 
 Humans are participants, not stock. Real people interacting with abstract graphics is the required image logic; abstract geometry never stands alone as the subject.
 
 **Key Characteristics:**
-- One continuous brand spectrum, {colors.brand-yellow} → {colors.brand-blue}; stops are sampled from the event mark, not chosen.
-- Black ({colors.ink}) carries the landmark silhouette and is the only "dark" in the identity so far.
-- Gradient is admissible only when it reads as light through a photonic element — the mark itself sets the standard.
-- Modular grid governs every surface; exactly one hero graphic is exempt per composition.
+- Preserve the supplied event mark and its original spectrum.
+- Use the campaign palette in `brand/tokens.json`; optical materials may shade these colors.
+- Use gradients for purposeful optical forms, not arbitrary backgrounds.
+- The connected hero assembly and secondary photonic glyphs may break the grid deliberately.
 - Event information occupies a reserved, graphic-free zone.
 - Type is bold with a four-level editorial hierarchy — display, subhead, body, caption.
 - Ribbons are layered both behind and in front of portrait photography.
-- All text remains live, editable text; all graphics remain vector shapes.
+- Keep campaign text native and editable. Optical 3D effects may use raster renders with editable source geometry.
 - No invented dates, venues, or sponsor marks: only supplied event facts appear.
 
 ## Colors
 
-> Source: `logobancakan26.png` (1254×1254, alpha) — dominant stops extracted by median-cut quantisation of the mark's opaque pixels, plus a direct pixel sample at the apex. Values are asset-derived, **not** yet Penpot tokens: no token sets or library colours exist in the file.
+The following colors describe the original event mark. Campaign colors and semantic values are defined in `brand/tokens.json`; the mark is not recolored.
 
-### Brand & Accent
-
-The palette is one spectrum, used as a single object rather than as separate accents.
+### Official mark spectrum
 
 | Semantic name | Hex | Notes |
 |---|---|---|
@@ -75,29 +73,25 @@ The palette is one spectrum, used as a single object rather than as separate acc
 | `brand-sky` | {colors.brand-sky} | left lobe |
 | `brand-blue` | {colors.brand-blue} | deepest stop, lower-left |
 
-Usage rule: a surface may use the whole spectrum (as the mark does) or **two adjacent stops**, never a rainbow of unrelated hues. Contrast rule, computed: **white text fails AA on all nine stops** (best case `brand-blue` at 3.44:1; worst `brand-yellow` at 1.20:1), while ink ({colors.ink}) passes on every one (6.10:1 – 17.44:1). Treat the spectrum as a light field and set ink on it, never white.
+The official mark retains its original spectrum. Campaign colors are governed by `brand/tokens.json`; optical materials may combine and shade them. Check contrast on the actual background.
 
 ### Surface
 
-Undefined. No canvas tone, no surface ladder, no token exists. The supplied lockup for JogjaDevs is a **white** mark, observed from its pixels (pure-white strokes on transparent), which means the organiser lockup requires a dark surface; the Bancakan mark carries a black silhouette on transparency, which requires a light surface. A dual-surface system (light poster / dark poster) is therefore implied by the assets, but the exact tone values are a `penpot-foundations` decision.
+Campaign cream and stage navy are defined in `brand/tokens.json`. Preserve the correct polarity of supplied marks.
 
 ### Text
 
-Only {colors.ink} is attested. No ink-muted or ink-subtle tier exists, and no text has been sampled from the canvas — there is no type in the file.
-
-### Semantic
-
-None. This is an event identity, not a product UI; do not pad a semantic palette into it.
+Use the campaign text colors in `brand/tokens.json` and verify contrast against the actual background.
 
 ## Typography
 
 ### Font Family
 
-Not defined. The brief specifies "bold typography with editorial hierarchy" and nothing about families. The JogjaDevs lockup contains lettering, but it is a supplied raster (772×1356 PNG), not a usable font — the wordmark must be placed as an image, never retyped. Display and text faces remain a `penpot-foundations` decision.
+For campaign exploration, use native MuseoModerno 800/900 for display, 700 for subordinate theme, and Plus Jakarta Sans 400 for details. Use the original JogjaDevs lockup rather than retyping it. Use no fallback fonts, synthetic widths, or stretching.
 
 ### Hierarchy
 
-No styles exist in the file. Required hierarchy is four levels of intent: display (event title), subhead (theme line), body (speaker names and roles), caption (date, venue, credits). Each level must differ in at least two of size, weight and tracking.
+Use up to four sizes at 1080px width: 224, 120, 44 and 28px. Use 176px instead of 224px only when measured text does not fit. Keep the complete theme across deliberate line breaks.
 
 ### Principles
 
@@ -107,11 +101,11 @@ Editorial: the page reads top-down in a clear sequence, and the largest element 
 
 ### Spacing System
 
-No spacing tokens exist. Once authored, the kit rule applies: all spacing on the 4px grid, with poster margins and gutters taken from the scale rather than hand-tuned per surface.
+Use the 4px placement rhythm and the existing spacing tokens where applicable.
 
 ### Grid & Container
 
-An underlying modular grid is mandatory. Hero graphics may break it; type and event information may not. Column count, margins and gutter are undefined and must be fixed once for posters and inherited by the deck.
+The portrait proposal is 1080 × 1350px, with 12 columns, 72px margins and 24px gutters. Other formats are defined in `brand/layout-rules.json`.
 
 ### Whitespace Philosophy
 
@@ -125,7 +119,7 @@ Flat by construction: no shadow spec exists and none is implied. Depth is produc
 
 ### Border Radius Scale
 
-Undefined; no shapes exist in the file. The shape language is organic and photonic, not corner-driven, so radius values must not be borrowed from a UI kit.
+The shape language is organic and photonic. Existing radius tokens are defined in `brand/tokens.json`.
 
 ### Graphic Language
 
@@ -137,23 +131,20 @@ Observed in `logobancakan26.png`: a droplet/leaf form that resolves to a point a
 
 ## Components
 
-> Source: the file has 0 library components. Nothing here is extracted from the canvas.
-
-No reusable parts exist yet. The intended families — poster masthead, event-information block, portrait card, ribbon stack, speaker grid cell — belong in `penpot-component-factory` once the palette and type scale exist, so posters and deck slides share one source. Supplied artwork (marks, avatars) is catalogued in Appendix B; it is not a library component and must be imported as images.
+The last live discovery found no local components. Build reusable event information, official marks and optical assemblies only after their approval. Recheck the live library before use.
 
 ## Do's and Don'ts
 
 ### Do
 
-- Keep an underlying modular grid and let one hero graphic break it (Composition rules).
+- Keep the modular grid and let the connected hero assembly and supporting glyphs break it deliberately.
 - Reserve clear zones for event information before placing graphics (Composition rules).
 - Layer ribbons behind and in front of portraits (Composition rules, Graphic language).
 - Combine digital logic with organic expression (Principles).
 - Keep people in the frame, interacting with the abstract graphics (Principles).
-- Use the brand spectrum as one continuous object, or two adjacent stops (derived from the mark).
-- Reconstitute the mark's geometry as vector shapes when scaling up — tapered bands, rounded lobes, needle apex (Brand Mark Geometry).
+- Use the campaign token palette and purposeful optical materials; preserve the official mark unchanged.
 - Place the JogjaDevs lockup as the supplied image on a dark surface; place the Bancakan mark on a light surface (observed asset polarity).
-- Keep all text live and editable; keep graphics as vector shapes (Prohibited list).
+- Keep all campaign text live and editable; retain editable source geometry for optical renders.
 - Keep the organiser credit "JogjaDevs" and the venue "Universitas Teknologi Yogyakarta" exactly as supplied.
 
 ### Don't
@@ -170,28 +161,25 @@ No reusable parts exist yet. The intended families — poster masthead, event-in
 
 ## Iteration Guide
 
-1. Author tokens with `penpot-foundations`: register the nine brand stops as colour tokens, add canvas/ink/surface values for the light and dark surfaces the assets imply, a 4px spacing scale, and the display/body type pair. Nothing else on the canvas until palette and type are approved.
+1. Reuse the existing tokens and verified native font variants. Propose missing tokens for approval before use.
 2. Build reusable poster parts with `penpot-component-factory` — masthead, event-information block, portrait card, ribbon stack, speaker-grid cell — so every surface instantiates components instead of redrawing them.
 3. Compose posters with `penpot-build-screen` adapted to poster format: grid first, hero graphic last, one section per call.
 4. Derive the deck with `penpot-build-deck`, inheriting grid, type scale and ribbon logic so slides and posters read as one family.
 5. Populate the speaker grid from `data/speakers.json` (20 dummy profiles); replace names, roles and avatars with real data before any public export.
 6. Gate the result: `penpot-audit-tokens` for off-system colour, `penpot-audit-accessibility` for contrast and text size at poster distance, `penpot-anti-slop` as the final check — the prohibited list is the brief's own slop test.
 7. Keep layers semantic with `penpot-rename-layers` so audits and later edits stay tractable.
-8. Re-export this DESIGN.md once tokens and components exist; the maps must then hold real token names and type metrics instead of asset samples.
+8. Keep this document consistent with the machine-readable token, typography and layout contracts.
 
 ## Known Gaps
 
-- No token library: 0 colour tokens, 0 type tokens, 0 spacing tokens, 0 components. Frontmatter values are sampled from supplied artwork and must be promoted to tokens.
-- No typography metrics: no family, size, weight, line-height or tracking anywhere. The lockup lettering is raster and cannot be read as a font.
-- No canvas or surface values; the light/dark split is inferred from asset polarity, not decided.
-- Poster formats undefined: print dimensions, bleed, safe margins. Deck aspect ratio undefined.
+- Existing Penpot color and typography-lab tokens do not cover every campaign need. Recheck live bindings and propose missing values before use.
+- Print specifications and deck aspect ratio remain proposals or undefined.
 - Real photography absent: 20 dummy avatars stand in (Appendix B, `data/speakers.json`). The brief requires real people interacting with the graphics; avatars cannot satisfy that.
 - Speaker content is fictional: all 20 names and roles are placeholders and must be replaced before publication.
 - No sponsor marks supplied, and none may be invented.
 - No logo usage licence stated: clear space, minimum size and permitted backgrounds are undecided beyond the observed polarity.
 - Copy language unspecified (Bahasa Indonesia, English, or bilingual).
 - Motion and interaction undefined; relevant only if screens or a playable deck flow are produced.
-- No `export_shape` review possible: the Penpot file has no shapes, and at write time the plugin tab was suspended by the browser. No visual claim is derived from a viewed export of the canvas.
 
 ## Appendix A — Event Facts (supplied)
 

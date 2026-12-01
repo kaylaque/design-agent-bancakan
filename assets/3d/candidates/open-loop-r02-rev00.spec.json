@@ -1,0 +1,108 @@
+{
+  "assetId": "open-loop-r02",
+  "revision": "rev00",
+  "stage": "gray",
+  "generatorScript": "scripts/gen/blender_ribbons.py",
+  "generatorVersion": "swept-mesh-v2",
+  "deterministic": true,
+  "geometry": {
+    "construction": "open Catmull-Rom loop with depth-separated crossing",
+    "controls": [
+      [
+        -3.2,
+        -0.9,
+        0
+      ],
+      [
+        -2.4,
+        -1.0,
+        0
+      ],
+      [
+        -1.35,
+        -0.75,
+        0.3
+      ],
+      [
+        -0.55,
+        -0.12,
+        0.36
+      ],
+      [
+        -0.25,
+        0.82,
+        0.22
+      ],
+      [
+        0.5,
+        1.45,
+        0.08
+      ],
+      [
+        1.15,
+        1.25,
+        -0.08
+      ],
+      [
+        0.92,
+        0.52,
+        -0.24
+      ],
+      [
+        0.12,
+        -0.36,
+        -0.3
+      ],
+      [
+        -0.3,
+        -0.7,
+        -0.22
+      ],
+      [
+        0.45,
+        -1.0,
+        -0.1
+      ],
+      [
+        1.5,
+        -0.7,
+        0
+      ],
+      [
+        2.55,
+        -0.12,
+        0
+      ],
+      [
+        3.25,
+        -0.25,
+        0
+      ]
+    ],
+    "widthProfile": [
+      0.55,
+      0.68,
+      0.62,
+      0.7,
+      0.58
+    ],
+    "endCaps": "rounded"
+  },
+  "widths": [
+    [
+      0.55,
+      0.68,
+      0.62,
+      0.7,
+      0.58
+    ]
+  ],
+  "thickness": "0.30 * width",
+  "crossSection": "rounded elliptical sweep",
+  "rotationMinimizingFrames": true,
+  "closedLoopFrameCorrection": true,
+  "closedLoopTwist": "sinusoidal periodic offset",
+  "arcLengthUV": "RibbonUV.u with explicit wrap at closed seam",
+  "materialPreset": null,
+  "resolution": 512
+}
